@@ -9,6 +9,57 @@ House rules for anything written here:
 
 ARTICLES = [
     {
+        "slug": "adjustments-budget-what-it-can-fix",
+        "topic": "Budgeting",
+        "title": "The adjustments budget: what it can fix, and what it can't",
+        "h1": "The adjustments budget: <span>what it can fix, and what it can't.</span>",
+        "lede": "February's adjustments budget is not a chance to rewrite the year. Section 28 of the MFMA says exactly what it may change.",
+        "date": "2026-12-06",
+        "minutes": 5,
+        "body": """
+<p>Once the <a href="/insights/mid-year-assessment-timeline/">section 72 mid-year assessment</a> has been tabled, many municipalities move straight into an adjustments budget. It is often treated as a second chance to rebuild the budget around what actually happened. It isn't. Section 28 of the Municipal Finance Management Act (MFMA) lists what an adjustments budget may do, and the Municipal Budget and Reporting Regulations set when each kind may be tabled.</p>
+<p>Only the mayor may table an adjustments budget, and the accounting officer prepares it. Here is what it can and can't fix.</p>
+
+<h2>What an adjustments budget can do</h2>
+<ul>
+  <li><strong>Reduce revenue that will not be collected.</strong> Where revenue is materially under-collected, the adjustments budget <em>must</em> bring the revenue and expenditure estimates down. This is the only change section 28 makes compulsory.</li>
+  <li><strong>Add revenue that has become available.</strong> But only to revise or accelerate spending programmes that are already in the budget. New money is not a licence for new projects.</li>
+  <li><strong>Move projected savings between votes.</strong> Savings expected in one vote can fund spending in another.</li>
+  <li><strong>Correct errors</strong> in the annual budget.</li>
+  <li><strong>Appropriate unforeseeable and unavoidable expenditure</strong> that the mayor authorised in an emergency, within the prescribed framework.</li>
+  <li><strong>Roll over funds</strong> left unspent at the end of the previous year, where the under-spending could not reasonably have been foreseen when the budget was approved.</li>
+  <li><strong>Authorise unauthorised expenditure</strong>, as one of the routes section 32 allows.</li>
+</ul>
+
+<h2>What it can't do</h2>
+<ul>
+  <li><strong>Raise rates or tariffs mid-year.</strong> Municipal taxes and tariffs may not be increased during the financial year, except where a financial recovery plan requires it.</li>
+  <li><strong>Leave the budget unfunded.</strong> The adjusted budget must still be funded by realistic revenue and cash. Keeping spending at the original level while cutting the revenue estimate fails that test.</li>
+  <li><strong>Fund new projects from additional revenue.</strong> Additional revenue may only revise or accelerate programmes that are already budgeted for.</li>
+</ul>
+
+<div class="callout">The compulsory change is the one most often skipped. Cutting revenue that will not be collected is uncomfortable, but a budget built on income that won't arrive is not funded.</div>
+
+<h2>When each kind may be tabled</h2>
+<ul class="timeline">
+  <li><b>Any time: revenue falling short</b>A downward adjustment for under-collected revenue is not tied to the February window.</li>
+  <li><b>After the mid-year assessment, by 28 February: the main adjustments budget</b>Additional revenue, shifts of savings between votes and corrections of errors go into one adjustments budget a year, tabled after the mid-year assessment and no later than the end of February.</li>
+  <li><b>Within 60 days: new national or provincial allocations</b>When a national or provincial adjustments budget gives the municipality more money, the mayor tables an adjustments budget at the next council meeting, within 60 days.</li>
+  <li><b>Within 60 days: emergency spending</b>Unforeseeable and unavoidable expenditure the mayor authorised must be appropriated in an adjustments budget within 60 days, or it becomes unauthorised expenditure.</li>
+  <li><b>By 25 August: roll-overs</b>Unspent funds from the year that has ended are rolled over in an adjustments budget after year end, approved by 25 August.</li>
+</ul>
+
+<h2>Three mistakes to avoid</h2>
+<ol>
+  <li><strong>Budgeting to match what was already spent.</strong> Moving budget to wherever the money went makes the variances disappear, but council loses the very information it needs. Explain the variance first; adjust only for the reasons section 28 allows.</li>
+  <li><strong>Forgetting the SDBIP.</strong> If the adjustments budget changes what will be delivered, the service delivery and budget implementation plan (SDBIP) targets must be revised too, and council approves those changes after the adjustments budget.</li>
+  <li><strong>A data string that doesn't match the council item.</strong> The adjustments budget is also submitted to National Treasury as an mSCOA data string. It should agree, line for line, to the adjustments budget tables council approved. Check both before uploading, not after a rejection.</li>
+</ol>
+
+<p>A good adjustments budget is short. It deals with the revenue that won't arrive, the money that has, and the errors that need fixing, and it leaves the rest of the budget council approved in place.</p>
+""",
+    },
+    {
         "slug": "why-treasury-rejects-a-data-string",
         "topic": "mSCOA data strings",
         "title": "5 reasons Treasury rejects a data string, and how to avoid each one",
