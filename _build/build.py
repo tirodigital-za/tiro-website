@@ -3,7 +3,7 @@
     python _build/build.py
 
 Writes insights/index.html, one insights/<slug>/index.html per article,
-health-check/index.html, sitemap.xml and robots.txt. index.html stays hand-written;
+health-check/index.html, payroll-check/index.html, sitemap.xml and robots.txt. index.html stays hand-written;
 the footer of every generated page is copied from it, so the two never drift.
 Folders starting with "_" are not published by GitHub Pages.
 """
@@ -11,7 +11,7 @@ import html, json, re, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from content import ARTICLES, HEALTH_CHECK, START  # noqa: E402
+from content import ARTICLES, HEALTH_CHECK, PAYROLL_CHECK, START  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://tirodigital.co.za"
@@ -23,7 +23,8 @@ FOOTER = re.search(r"<footer>.*?</footer>", index, re.S).group(0).replace('href=
 FOOTER = FOOTER.replace("Tiro Digital, back to top", "Tiro Digital, home")
 
 NAV = [("/#services", "Services", None), ("/health-check/", "Health check", "health"),
-       ("/insights/", "Insights", "insights"), ("/#approach", "Approach", None)]
+       ("/payroll-check/", "Payroll check", "payroll"), ("/insights/", "Insights", "insights"),
+       ("/#approach", "Approach", None)]
 
 
 def header(active):
@@ -96,6 +97,12 @@ CTA = """<div class="cta-box">
   <a class="btn btn-primary" href="/health-check/">See the health check</a>
 </div>"""
 
+# Articles with "cta": "payroll" point at the payroll check instead.
+CTA_PAYROLL = """<div class="cta-box">
+  <div><h2>Want your payroll checked?</h2><p>Our payroll check ties your payroll to the ledger, the mSCOA accounts, SARS and the budget, at a fixed fee agreed before we start.</p></div>
+  <a class="btn btn-primary" href="/payroll-check/">See the payroll check</a>
+</div>"""
+
 
 def start_box(slug):
     """The free method: four steps the reader can take this month, shown before the CTA."""
@@ -116,7 +123,7 @@ def write(rel, text):
     print("wrote", rel)
 
 
-pages = [("/", "2026-12-02", "1.0")]
+pages = [("/", "2026-12-07", "1.0")]
 
 # ---- articles
 for a in ARTICLES:
@@ -135,7 +142,7 @@ for a in ARTICLES:
 {a['body']}
 {start_box(a['slug'])}
 <p class="note">General guidance only, not advice on any municipality's specific circumstances. Deadlines and requirements are set by the MFMA, its regulations and National Treasury circulars, which change: confirm the current version before relying on a date or threshold.</p>
-{CTA}
+{CTA_PAYROLL if a.get('cta') == 'payroll' else CTA}
       </article>
     </div>
   </section>"""
@@ -184,6 +191,15 @@ schema = {"@context": "https://schema.org", "@type": "Service", "name": h["title
           "description": h["lede"], "url": SITE + "/health-check/"}
 write("health-check/index.html", page("/health-check/", h["page_title"], h["lede"], h["body"], "health", schema))
 pages.append(("/health-check/", h["date"], "0.9"))
+
+# ---- payroll check
+h = PAYROLL_CHECK
+schema = {"@context": "https://schema.org", "@type": "Service", "name": h["title"],
+          "serviceType": "Municipal payroll review", "provider": ORG, "areaServed": "ZA",
+          "audience": {"@type": "Audience", "audienceType": "South African municipalities"},
+          "description": h["lede"], "url": SITE + "/payroll-check/"}
+write("payroll-check/index.html", page("/payroll-check/", h["page_title"], h["lede"], h["body"], "payroll", schema))
+pages.append(("/payroll-check/", h["date"], "0.9"))
 
 # ---- sitemap + robots
 urls = "\n".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>" for p, d, pr in pages)

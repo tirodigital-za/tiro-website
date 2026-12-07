@@ -14,6 +14,43 @@ House rules for anything written here:
 
 ARTICLES = [
     {
+        "slug": "payroll-before-it-reaches-the-ledger",
+        "topic": "Payroll",
+        "title": "Five places municipal payroll goes wrong before it reaches the ledger",
+        "h1": "Five places payroll goes wrong <span>before it reaches the ledger.</span>",
+        "lede": "The payroll can run perfectly and still post the wrong numbers. Five places to look before the mid-year review, the new budget and the SARS reconciliation.",
+        "date": "2026-12-07",
+        "minutes": 5,
+        "cta": "payroll",
+        "body": """
+<p>Employee costs are usually the largest item in a municipal operating budget, and they are under more pressure than usual right now. Councils elected in November 2026 have new office-bearers on the payroll, the mid-year assessment in January will show whether employee costs are running ahead of budget, and next year's budget will be built largely from the current payroll.</p>
+<p>Most payroll problems are not calculation errors. The payslips are right. What goes wrong is the journey from the payroll system to the general ledger, and from there into the data string. Here are five places to look.</p>
+
+<h2>1. Posting rules nobody has opened since go-live</h2>
+<p>A payroll system posts to the ledger through a table of rules: for each pay code, and often for each department, one account is debited and another credited. The rules are set up when the system is implemented and are rarely reviewed after that.</p>
+<p>When a new allowance is added, a department is restructured or the chart of accounts changes, a rule can end up pointing at the wrong mSCOA item, the wrong function or the wrong control account. The payroll still balances. The ledger quietly doesn't, and the error repeats every month until someone looks.</p>
+
+<h2>2. Control accounts that never clear</h2>
+<p>Salary control and the third-party controls (PAYE, UIF, SDL, pension, medical aid, union fees) should clear after each payover. A balance that grows month after month is usually a symptom of the first problem: a deduction credited to one control account and paid out of another.</p>
+<p>These balances are easy to carry forward and hard to explain at audit time. The longer they run, the harder they are to unpick.</p>
+
+<h2>3. SARS figures that don't agree</h2>
+<p>PAYE, UIF and SDL should be the same number in three places: the payroll, the monthly EMP201 return and the ledger. When they differ, the gap tends to surface at the EMP501 reconciliation, when it is harder and more expensive to fix.</p>
+
+<h2>4. Councillors on the wrong scale</h2>
+<p>Councillor pay is capped. Each year the Minister responsible for local government publishes upper limits for the salaries, allowances and benefits of council members, by position and by the municipality's grade, under the Remuneration of Public Office Bearers Act. After an election, every new office-bearer has to be loaded on the right position and the right limit, and the yearly notice often arrives after the financial year has started, with back pay to work out.</p>
+<p>The MFMA's definition of irregular expenditure specifically includes spending that does not follow that Act, so payments above the upper limit are not a small matter. They are among the things the auditors test every year.</p>
+<div class="callout">The payslips can all be right while the ledger, SARS and the budget are all wrong.</div>
+
+<h2>5. A budget built on last year's payroll</h2>
+<p>Employee costs are usually budgeted from the payroll, so a posting error in the payroll becomes an error in the budget: the cost lands on the wrong vote or item, and the budget's staff-cost supporting tables don't match what the payroll actually pays.</p>
+<p>The same goes for the leave liability at year-end. A provision taken from payroll figures, rather than from leave days and pay rates, can be badly wrong in either direction.</p>
+
+<h2>None of this needs a new system</h2>
+<p>Every one of these is found the same way: compare the payroll with the ledger, pay code by pay code, for a recent month, and read the posting rules. It is worth doing at least once a year, and before every budget.</p>
+""",
+    },
+    {
         "slug": "adjustments-budget-what-it-can-fix",
         "topic": "Budgeting",
         "title": "The adjustments budget: what it can fix, and what it can't",
@@ -291,6 +328,12 @@ ARTICLES = [
 
 # The free method at the end of each article: (heading, [(when, what), ...]).
 START = {
+    "payroll-before-it-reaches-the-ledger": ("Start this month", [
+        ("Week 1: list the control accounts", "Pull the balances of salary control and every third-party control for the last three months. Mark any that don't clear."),
+        ("Week 2: a three-way SARS check", "For last month, agree PAYE, UIF and SDL between the payroll, the EMP201 and the ledger."),
+        ("Week 3: read the posting rules", "Print the payroll system's ledger set-up for your largest pay codes, and check each debit and credit account against your chart."),
+        ("Week 4: councillors and the budget", "List each office-bearer position against the current upper limit, and compare year-to-date employee costs to the budget by vote."),
+    ]),
     "adjustments-budget-what-it-can-fix": ("Start this month", [
         ("Week 1: find the revenue that won't arrive", "List the revenue lines collecting well below budget. Use cash received, not the billing report."),
         ("Week 2: give every change its ground", "Next to each proposed change, write which ground in section 28 it relies on. A change with no ground comes out."),
@@ -440,6 +483,135 @@ HEALTH_CHECK = {
       <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:26px">
         <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Data%20string%20health%20check%20quote">Ask for a quote</a>
         <a class="btn btn-ghost" href="/insights/why-treasury-rejects-a-data-string/">Read: 5 reasons strings are rejected</a>
+      </div>
+    </div>
+  </section>""",
+}
+
+
+PAYROLL_CHECK = {
+    "title": "Municipal payroll check",
+    "page_title": "Municipal payroll check | Tiro Digital",
+    "date": "2026-12-07",
+    "lede": "A fixed-fee check that your payroll reaches the ledger, the right mSCOA accounts, SARS and the budget correctly, whichever system runs it. Report in 5 or 10 working days.",
+    "body": f"""  <section class="page-hero on-dark">
+    <div class="wrap">
+      <div class="eyebrow">Fixed-fee payroll check</div>
+      <h1>Payroll is your biggest cost. <span>Is it landing in the right place?</span></h1>
+      <p class="lead">Our payroll check tests whether your payroll reaches the ledger, the right mSCOA accounts, SARS and the budget, whichever system runs it. One clear report, with the Rand value of every finding and who fixes it.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Payroll%20check">Book a payroll check</a>
+        <a class="btn btn-ghost" href="#what-you-get">What we check</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid2" style="align-items:start">
+      <div class="prose">
+        <div class="eyebrow">The problem</div>
+        <h2 style="margin-top:12px">The payroll ran. So why won't the control accounts clear?</h2>
+        <p>Employee costs are usually a municipality's largest operating expense. Every rand passes through the payroll system's posting rules before it reaches the ledger and the data string.</p>
+        <p>One wrong rule can post to the wrong mSCOA item or control account every month, for years, without anyone noticing. It shows up later: control accounts that never clear, a SARS reconciliation that won't balance, employee costs that don't match the budget, or an audit finding.</p>
+      </div>
+      <div class="box">
+        <h3>Signs you need one</h3>
+        <ul>
+          <li>Salary or third-party control accounts that don't clear</li>
+          <li>PAYE, UIF or SDL that differ between the payroll, the EMP201 and the ledger</li>
+          <li>New office-bearers since the November 2026 elections</li>
+          <li>Employee costs running ahead of the budget at mid-year</li>
+          <li>A new payroll system, a chart version change or a new payroll administrator</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="what-you-get" class="mist">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">What we check</div>
+        <h2>Eight checks. One report the CFO can act on.</h2>
+        <p>Every finding carries its Rand value where it can be measured, the fix, and who applies it: your payroll office, your payroll vendor or the finance team.</p>
+      </div>
+      <div class="chapters">
+        <div><div><h3>Payroll to ledger</h3><p>Payroll totals tied to the ledger by month and pay code, and control accounts that clear.</p></div></div>
+        <div><div><h3>The posting map</h3><p>Every pay code to the right mSCOA item, fund, function and control account.</p></div></div>
+        <div><div><h3>mSCOA segments</h3><p>Postings on valid segments for your chart version, with councillors and senior managers on their own items.</p></div></div>
+        <div><div><h3>SARS payovers</h3><p>PAYE, UIF and SDL agreed across the payroll, your EMP201s and the ledger.</p></div></div>
+        <div><div><h3>Councillor upper limits</h3><p>Each office-bearer's package against the upper limit for your municipality's grade.</p></div></div>
+        <div><div><h3>Overtime and acting allowances</h3><p>Tested against council policy and the staff regulations.</p></div></div>
+        <div><div><h3>Payroll against the budget</h3><p>Actual employee costs against the adopted budget by vote, and your employee cost ratio.</p></div></div>
+        <div><div><h3>Leave liability</h3><p>How the leave provision is worked out, and whether it ties to the leave records.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid2" style="align-items:start">
+      <div class="box">
+        <h3>What you receive</h3>
+        <ul>
+          <li>A findings report, every finding ranked, with its Rand value</li>
+          <li>Correction journals prepared for the CFO to approve and post</li>
+          <li>A corrected posting map for your payroll office or vendor to load</li>
+          <li>A one-page summary for the audit committee or MPAC</li>
+          <li>A walkthrough call with the CFO and the payroll office</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>What we need from you</h3>
+        <ul>
+          <li>Payroll totals by month, pay code and department, from your system's standard reports</li>
+          <li>The payroll system's general ledger set-up report</li>
+          <li>The ledger's payroll journals and control account balances</li>
+          <li>Your EMP201s and the adopted budget</li>
+        </ul>
+        <p style="margin-top:12px">A missing input doesn't stop the work: the affected check is marked as not assessed, and the report says so plainly.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mist">
+    <div class="wrap grid2" style="align-items:start">
+      <div class="box">
+        <h3>How we protect your staff's information</h3>
+        <ul>
+          <li>A POPIA operator agreement is signed before any data moves</li>
+          <li>We work from totals: names, ID numbers and bank details stay with you</li>
+          <li>Any exceptions are listed by employee number only</li>
+          <li>Read-only: we never change your payroll system or post a journal</li>
+          <li>Your data is deleted 90 days after the final report</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>How it runs</h3>
+        <ul>
+          <li><b>Days 1–2:</b> inputs received and checked</li>
+          <li><b>Next days:</b> payroll tied to the ledger, posting map and SARS tested</li>
+          <li><b>Full check:</b> councillors, allowances, budget and leave liability added</li>
+          <li><b>Last two days:</b> report drafted, walkthrough held, final report issued</li>
+        </ul>
+        <p style="margin-top:12px">Remote by default. 5 working days for the quick check, 10 for the full check, from a complete set of inputs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="approach on-dark">
+    <div class="wrap">
+      <div class="head" style="margin-bottom:28px">
+        <div class="eyebrow">Fee</div>
+        <h2>Fixed price. Agreed upfront.</h2>
+        <p>{_FEE_NOTE}</p>
+      </div>
+      <div class="steps" style="grid-template-columns:repeat(2,1fr)">
+        <div class="step"><b>QUICK</b><h3>Quick check</h3><p>One recent month: payroll to ledger, the posting map and SARS payovers. 5 working days.</p></div>
+        <div class="step"><b>FULL</b><h3>Full check</h3><p>The financial year to date, all eight checks. 10 working days.</p></div>
+      </div>
+      <p style="color:#C9D6E3;margin-top:36px;max-width:720px">The report is yours to keep, put in your audit file and share with your payroll vendor, whether or not you work with us afterwards. Tiro Digital is independent of payroll software vendors: we work from your system's own reports, whether it runs on PayDay, Sage 300 People (VIP) or another system.</p>
+      <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:26px">
+        <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Payroll%20check%20quote">Ask for a quote</a>
+        <a class="btn btn-ghost" href="/insights/payroll-before-it-reaches-the-ledger/">Read: where payroll goes wrong</a>
       </div>
     </div>
   </section>""",
