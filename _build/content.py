@@ -5,6 +5,11 @@ House rules for anything written here:
   no Rand limits. Name the law; tell the reader to confirm the current circular.
 - No client, municipality or employer names. No demarcation codes.
 - Company voice ("we"), South African English, no founder name.
+- Every article ends with a START plan (below): four steps a municipality can do itself in the
+  next month. It is the free method; the health check is the paid next step. Keep the steps
+  practical and in-house: no figures that change yearly, no promise of a result.
+- Tie each new article to something current (a deadline in the MFMA calendar, a new Treasury
+  circular, a new policy) and say so in the opening paragraph.
 """
 
 ARTICLES = [
@@ -282,6 +287,53 @@ ARTICLES = [
 """,
     },
 ]
+
+
+# The free method at the end of each article: (heading, [(when, what), ...]).
+START = {
+    "adjustments-budget-what-it-can-fix": ("Start this month", [
+        ("Week 1: find the revenue that won't arrive", "List the revenue lines collecting well below budget. Use cash received, not the billing report."),
+        ("Week 2: give every change its ground", "Next to each proposed change, write which ground in section 28 it relies on. A change with no ground comes out."),
+        ("Week 3: test that it is still funded", "Run the cash flow at the rate you are actually collecting, and list the SDBIP targets that will have to move."),
+        ("Week 4: check the string against the tables", "Before upload, agree the adjustments data string line by line to the tables council will approve."),
+    ]),
+    "why-treasury-rejects-a-data-string": ("Start this month", [
+        ("Week 1: count your repeats", "Pull the results of your recent submissions. List every rejection reason and how often it came back."),
+        ("Week 2: fix the cause, with a name on it", "Give each repeat error an owner, and fix the mapping or chart master behind it, not only the transaction."),
+        ("Week 3: write the routine down", "Turn the five pre-upload checks into a one-page checklist, signed by a second person."),
+        ("Week 4: use it on the next upload", "Run the checklist on the next monthly string and file the evidence with the submission."),
+    ]),
+    "mid-year-assessment-timeline": ("Before 25 January", [
+        ("This week: own the December close", "Agree the close checklist, and the person responsible for each reconciliation, before the office closes."),
+        ("Before the holidays: ask for explanations", "Send every budget holder their half-year variances and the date their explanations are due."),
+        ("First week of January: one template", "Collect SDBIP progress and progress on last year's audit findings in the same template."),
+        ("Before submission: tie it to December", "Agree the figures in the draft assessment to the December data string you submitted."),
+    ]),
+    "twelve-equal-months-is-a-trap": ("Start this month", [
+        ("Week 1: find the flat lines", "Run a report of every budget line split evenly over twelve months, and rank them by value."),
+        ("Week 2: ask the project managers", "For each capital project, get the month the contractor is expected on site from the procurement plan."),
+        ("Week 3: re-phase the big ones", "Re-phase the largest lines and the grants, and compare them to the SDBIP's monthly projections."),
+        ("Week 4: make it the rule", "Agree which changes go into the SDBIP revision after the adjustments budget, and make realistic phasing a rule for next year's budget."),
+    ]),
+    "clean-audit-is-not-financial-health": ("Start this month", [
+        ("Week 1: the collection rate", "Work out how much of last month's billing was actually collected in cash, and test the cash flow budget at that rate."),
+        ("Week 2: the 30-day test", "Find the share of invoices paid within 30 days last month, and the value of creditors older than 30 days."),
+        ("Week 3: spending against the plan", "Compare year-to-date capital and grant spending to the phased budget, and list the projects that are behind."),
+        ("Week 4: one page for council", "Put the three answers on one page, each with a trend, and table it at the next finance committee."),
+    ]),
+    "audit-action-plans-that-work": ("Start this month", [
+        ("Week 1: names and dates", "Check every finding in the plan has one named person and a real date. Replace every \"ongoing\"."),
+        ("Week 2: the repeat findings", "For each finding that came back from last year, write its cause in one line and the action that removes it."),
+        ("Week 3: decide the evidence", "For each action, decide what proves it is done and works, and where that evidence will be filed."),
+        ("Week 4: put it on the agenda", "Add the plan to the monthly management meeting, and ask internal audit which completed actions they will test."),
+    ]),
+    "ten-questions-for-councillors": ("Before your next finance committee", [
+        ("Pick two", "Choose two questions from the list that matter most in your municipality right now."),
+        ("Ask in writing", "Send them to the committee secretary ahead of the meeting, so the answer can be prepared."),
+        ("Ask to be shown", "At the meeting, ask for the answer to be shown from the financial system, not only stated."),
+        ("Make it permanent", "Ask for the same view to be added to the monthly report from then on."),
+    ]),
+}
 
 _FEE_NOTE = "One fixed fee, quoted and agreed in writing before we start. Not hourly: if the inputs are complete, the fee does not move."
 

@@ -11,7 +11,7 @@ import html, json, re, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from content import ARTICLES, HEALTH_CHECK  # noqa: E402
+from content import ARTICLES, HEALTH_CHECK, START  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://tirodigital.co.za"
@@ -97,6 +97,18 @@ CTA = """<div class="cta-box">
 </div>"""
 
 
+def start_box(slug):
+    """The free method: four steps the reader can take this month, shown before the CTA."""
+    heading, steps = START[slug]
+    items = "\n".join(f"    <li><b>{html.escape(w)}</b>{html.escape(x)}</li>" for w, x in steps)
+    return f"""<div class="start-box">
+  <h2>{html.escape(heading)}</h2>
+  <ul class="timeline">
+{items}
+  </ul>
+</div>"""
+
+
 def write(rel, text):
     p = ROOT / rel
     p.parent.mkdir(parents=True, exist_ok=True)
@@ -121,6 +133,7 @@ for a in ARTICLES:
     <div class="wrap">
       <article class="prose">
 {a['body']}
+{start_box(a['slug'])}
 <p class="note">General guidance only, not advice on any municipality's specific circumstances. Deadlines and requirements are set by the MFMA, its regulations and National Treasury circulars, which change: confirm the current version before relying on a date or threshold.</p>
 {CTA}
       </article>
