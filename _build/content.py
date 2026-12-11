@@ -661,3 +661,133 @@ PAYROLL_CHECK = {
     </div>
   </section>""",
 }
+
+
+REVENUE_CHECK = {
+    "title": "Municipal billing and revenue reconciliation",
+    "page_title": "Billing and revenue reconciliation | Tiro Digital",
+    "date": "2026-12-11",
+    "lede": "We prove your customer ledger, debtor control votes, billing source and cash book against each other, trace every difference to the transaction behind it, and leave your revenue team able to keep them agreed.",
+    "body": """  <section class="page-hero on-dark">
+    <div class="wrap">
+      <div class="eyebrow">Billing &amp; revenue reconciliation</div>
+      <h1>Your debtors say one thing. <span>Does the ledger agree?</span></h1>
+      <p class="lead">We prove your revenue books against each other, find the exact transaction or set-up behind every difference, and leave your revenue team able to keep them agreed every month. Findings come with the batch, the date and the account, not a general impression.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Debtors%20reconciliation%20check">Book a debtors reconciliation check</a>
+        <a class="btn btn-ghost" href="#what-you-get">What we check</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid2" style="align-items:start">
+      <div class="prose">
+        <div class="eyebrow">The problem</div>
+        <h2 style="margin-top:12px">Four books that must agree</h2>
+        <p>Revenue is believable when four books tell the same story: the <b>customer ledger</b> (what the statements say), the <b>debtor control votes</b> in the general ledger, the <b>billing source</b> (valuation roll, services, meters and tariffs) and the <b>cash book</b>.</p>
+        <p>When they drift apart, it rarely shows in one place. It shows as an age analysis that doesn't agree to the trial balance, an audit finding on receivables, revenue in the wrong line of Treasury's schedules, or a re-billing that nobody trusts afterwards.</p>
+      </div>
+      <div class="box">
+        <h3>Signs you need one</h3>
+        <ul>
+          <li>The age analysis doesn't agree to the trial balance</li>
+          <li>Audit findings on receivables or property rates, year after year</li>
+          <li>A re-billing or debtors load, and nobody trusts the debtors since</li>
+          <li>Interest on arrears flagged by the auditors: too low one year, too high the next</li>
+          <li>Rates revenue that looks wrong, or nil, in Treasury's monthly reports</li>
+          <li>Large unallocated deposits that never seem to clear</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="what-you-get" class="mist">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">What we check</div>
+        <h2>Nine proofs. One fix list with owners.</h2>
+        <p>Each difference is traced to the batch or set-up that caused it, ranked by its effect, and given an owner: your revenue office, your billing vendor or the finance team.</p>
+      </div>
+      <div class="chapters">
+        <div><div><h3>Ledger to control votes</h3><p>The customer ledger agreed to the debtor control votes at every month end, to the cent.</p></div></div>
+        <div><div><h3>Transaction codes</h3><p>Every billing, receipt, rebate and journal code tested for the accounts it posts to, and the direction.</p></div></div>
+        <div><div><h3>Customer classes</h3><p>Every account in a customer group, and each group posting to the right control vote.</p></div></div>
+        <div><div><h3>Billing completeness</h3><p>Properties on the valuation roll, and connected services, billed every month.</p></div></div>
+        <div><div><h3>Property categories</h3><p>The category billed agreed to the valuation roll, so the rates and the AFS note are both right.</p></div></div>
+        <div><div><h3>Interest on arrears</h3><p>Interest charged tested against the policy that applied in each year.</p></div></div>
+        <div><div><h3>Receipts allocation</h3><p>Unallocated deposits explained, and receipts posted to the right accounts and periods.</p></div></div>
+        <div><div><h3>Period integrity</h3><p>No postings into closed months, audited years or months already reported to Treasury.</p></div></div>
+        <div><div><h3>Write-off authority</h3><p>Every write-off and reinstatement traced to a council or delegated decision.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid2" style="align-items:start">
+      <div class="box">
+        <h3>What you receive</h3>
+        <ul>
+          <li>Every difference between the books traced to its batch, date and account</li>
+          <li>A ranked fix list, with an owner for each item</li>
+          <li>Correcting journals staged and proven for your officials to approve and post</li>
+          <li>Where it applies, the effect on Treasury's schedules (rates, receipts and aged debtors)</li>
+          <li>A one-hour briefing for the CFO</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>What we need from you</h3>
+        <ul>
+          <li>Read-only access to a copy of the financial system database, or our read-only scripts run by your team</li>
+          <li>Month-end age analyses and trial balances for the period</li>
+          <li>The valuation roll and the tariff schedules</li>
+          <li>The credit control, debt collection and tariff policies for each year in scope</li>
+        </ul>
+        <p style="margin-top:12px">A missing input doesn't stop the work: the affected proof is marked as not assessed, and the report says so plainly.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mist">
+    <div class="wrap grid2" style="align-items:start">
+      <div class="box">
+        <h3>What we never do</h3>
+        <ul>
+          <li>Post to your live ledger: your officials post, we stage and prove</li>
+          <li>Agree a journal amount in a meeting before it is proven on a copy</li>
+          <li>Change audited years, or months already reported to Treasury, without the CFO's written decision</li>
+          <li>Ask for passwords: you sign us in, or run the read-only scripts we provide</li>
+        </ul>
+        <p style="margin-top:12px">A POPIA operator agreement is signed before any customer data moves.</p>
+      </div>
+      <div class="box">
+        <h3>Why it fits with the rest of our work</h3>
+        <ul>
+          <li>Revenue errors are among the most visible <a href="/health-check/" style="color:var(--teal-dark);font-weight:600">data string</a> errors: we fix them at the source, not only in the schedules</li>
+          <li>Receivables, impairment and restatements are audit-readiness questions</li>
+          <li>The same "prove the sub-ledger against the ledger" method as our <a href="/payroll-check/" style="color:var(--teal-dark);font-weight:600">payroll check</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="approach on-dark">
+    <div class="wrap">
+      <div class="head" style="margin-bottom:28px">
+        <div class="eyebrow">Fee</div>
+        <h2>Start small. Fixed price, agreed upfront.</h2>
+        <p>The debtors reconciliation check and the full health check are fixed fees, quoted and agreed in writing before we start. Clean-up support is quoted per month, on scope.</p>
+      </div>
+      <div class="steps" style="grid-template-columns:repeat(3,1fr)">
+        <div class="step"><b>CHECK</b><h3>Debtors reconciliation check</h3><p>Customer ledger against the control votes at every month end of the year, every difference traced, a ranked fix list and a CFO briefing. About 10 working days.</p></div>
+        <div class="step"><b>FULL</b><h3>Billing and revenue health check</h3><p>All nine proofs, including categories against the valuation roll, billing completeness, interest per year and the effect on Treasury's schedules. About 4 weeks.</p></div>
+        <div class="step"><b>SUPPORT</b><h3>Revenue clean-up support</h3><p>Staging correcting journals, proving a re-billing or debtors load on a test copy before it goes live, a monthly revenue checklist and training for the revenue team.</p></div>
+      </div>
+      <p style="color:#C9D6E3;margin-top:36px;max-width:720px">The report is yours to keep, put in your audit file and share with your billing vendor, whether or not you work with us afterwards. We work from your financial system's own tables, so we are independent of billing software vendors.</p>
+      <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:26px">
+        <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Billing%20and%20revenue%20reconciliation%20quote">Ask for a quote</a>
+        <a class="btn btn-ghost" href="/health-check/">See the data string health check</a>
+      </div>
+    </div>
+  </section>""",
+}

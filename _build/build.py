@@ -11,7 +11,7 @@ import html, json, re, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from content import ARTICLES, HEALTH_CHECK, PAYROLL_CHECK, START  # noqa: E402
+from content import ARTICLES, HEALTH_CHECK, PAYROLL_CHECK, REVENUE_CHECK, START  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://tirodigital.co.za"
@@ -23,7 +23,8 @@ FOOTER = re.search(r"<footer>.*?</footer>", index, re.S).group(0).replace('href=
 FOOTER = FOOTER.replace("Tiro Digital, back to top", "Tiro Digital, home")
 
 NAV = [("/#services", "Services", None), ("/health-check/", "Health check", "health"),
-       ("/payroll-check/", "Payroll check", "payroll"), ("/insights/", "Insights", "insights"),
+       ("/payroll-check/", "Payroll check", "payroll"), ("/revenue-check/", "Revenue check", "revenue"),
+       ("/insights/", "Insights", "insights"),
        ("/#approach", "Approach", None)]
 
 
@@ -200,6 +201,15 @@ schema = {"@context": "https://schema.org", "@type": "Service", "name": h["title
           "description": h["lede"], "url": SITE + "/payroll-check/"}
 write("payroll-check/index.html", page("/payroll-check/", h["page_title"], h["lede"], h["body"], "payroll", schema))
 pages.append(("/payroll-check/", h["date"], "0.9"))
+
+# ---- billing and revenue reconciliation (service 6)
+h = REVENUE_CHECK
+schema = {"@context": "https://schema.org", "@type": "Service", "name": h["title"],
+          "serviceType": "Municipal billing and revenue reconciliation", "provider": ORG, "areaServed": "ZA",
+          "audience": {"@type": "Audience", "audienceType": "South African municipalities"},
+          "description": h["lede"], "url": SITE + "/revenue-check/"}
+write("revenue-check/index.html", page("/revenue-check/", h["page_title"], h["lede"], h["body"], "revenue", schema))
+pages.append(("/revenue-check/", h["date"], "0.9"))
 
 # ---- sitemap + robots
 urls = "\n".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>" for p, d, pr in pages)
