@@ -14,6 +14,44 @@ House rules for anything written here:
 
 ARTICLES = [
     {
+        "slug": "draft-budget-by-31-march",
+        "topic": "Budgeting",
+        "title": "Draft budget by 31 March: what to start in February",
+        "h1": "Draft budget by 31 March: <span>what to start in February.</span>",
+        "lede": "The draft budget is tabled in March, but it is built in February. Four things to get right first, and one test to run before the mayor tables it.",
+        "date": "2026-12-11",
+        "minutes": 5,
+        "body": """
+<p>Section 16 of the Municipal Finance Management Act (MFMA) requires the mayor to table the annual budget in council at least 90 days before the budget year starts on 1 July: in practice, by 31 March. For councils elected in November 2026, it is their first full budget, and it is built in the same weeks as the <a href="/insights/mid-year-assessment-timeline/">section 72 mid-year assessment</a> and the <a href="/insights/adjustments-budget-what-it-can-fix/">adjustments budget</a>.</p>
+<p>That leaves February as the month when the draft is actually built. A budget that is assembled in the last two weeks of March usually shows it: last year's figures plus a percentage, a payroll that doesn't match the staff establishment, and capital projects that will not start on time. Here are four things to start now.</p>
+
+<h2>1. A baseline from what actually happened</h2>
+<p>Start from the first six months' actual figures, not from last year's budget. The mid-year assessment has already done the work: it shows which revenue sources are collecting below budget, which votes are overspending and which projects are behind.</p>
+<p><strong>Check:</strong> for each major revenue source and expenditure item, compare the full-year forecast from the mid-year assessment with the draft. Where the draft is higher, write down why it will be different next year.</p>
+
+<h2>2. Payroll costed post by post</h2>
+<p>Employee costs are usually the largest item in the operating budget, and they are easy to get wrong with a single percentage. Cost every filled post from the current payroll, add only the vacancies that are funded and planned to be filled, and budget councillor remuneration within the current upper limits.</p>
+<p><strong>Check:</strong> the number of posts in the budget agrees to the approved staff establishment, and the payroll ledger agrees to the payroll system. We wrote about <a href="/insights/payroll-before-it-reaches-the-ledger/">where payroll goes wrong before it reaches the ledger</a>.</p>
+
+<h2>3. Tariffs that start with the cost of supply</h2>
+<p>Tariffs and the budget-related policies are tabled with the draft budget and go out for public comment with it. If next year's tariffs are set by adding a percentage to this year's, nobody can say whether a service covers its cost.</p>
+<p><strong>Check:</strong> for water, electricity, sanitation and refuse, list the cost of supply (bulk purchases, losses, maintenance, staff and depreciation) and compare it with the revenue the proposed tariff will raise at your actual collection rate.</p>
+
+<h2>4. Capital projects that are ready</h2>
+<p>Only budget a project if it is linked to the IDP, its funding is confirmed and it can realistically start in the year. A project with no design, no procurement plan or unconfirmed grant funding becomes next year's underspending.</p>
+<p><strong>Check:</strong> for each project, record the IDP reference, the funding source and when it will start. Phase the spending by month to that plan, not in <a href="/insights/twelve-equal-months-is-a-trap/">twelve equal months</a>.</p>
+
+<div class="callout">A draft that misses 31 March does not only break a deadline. It shortens public consultation and leaves less time to fix what National Treasury and the provincial treasury find.</div>
+
+<h2>Before the mayor tables it: the funding test</h2>
+<p>Section 18 of the MFMA requires the budget to be funded from revenue that is realistically expected to be collected and from cash-backed accumulated funds. A budget can balance on paper and still fail this test, because billing is not collection.</p>
+<p>Run the cash flow budget at the rate you actually collect, using the first six months as evidence, and check that the year ends with enough cash to cover your commitments. Use the macroeconomic assumptions in National Treasury's current budget circulars rather than your own.</p>
+
+<h2>After tabling</h2>
+<p>Once tabled, the budget is made public, the community is invited to comment and the budget is sent to National Treasury and the provincial treasury, together with its data string. Council must consider approving the budget at least 30 days before the year starts, so by the end of May. The months between tabling and approval are for consultation and corrections, not for building the budget for the first time.</p>
+""",
+    },
+    {
         "slug": "payroll-before-it-reaches-the-ledger",
         "topic": "Payroll",
         "title": "Five places municipal payroll goes wrong before it reaches the ledger",
@@ -328,6 +366,12 @@ ARTICLES = [
 
 # The free method at the end of each article: (heading, [(when, what), ...]).
 START = {
+    "draft-budget-by-31-march": ("Start this month", [
+        ("Week 1: build the baseline", "Take the full-year forecast from the mid-year assessment for every major revenue source and expenditure item, and use it as the starting point for the draft."),
+        ("Week 2: cost the payroll", "Cost every filled post from the payroll, add only funded vacancies, and agree the number of posts to the approved staff establishment."),
+        ("Week 3: cost of supply", "For each trading service, list what it costs to supply and what the proposed tariff raises at your actual collection rate."),
+        ("Week 4: projects and the funding test", "Keep only capital projects with an IDP link, confirmed funding and a start date, then run the cash flow budget at your actual collection rate."),
+    ]),
     "payroll-before-it-reaches-the-ledger": ("Start this month", [
         ("Week 1: list the control accounts", "Pull the balances of salary control and every third-party control for the last three months. Mark any that don't clear."),
         ("Week 2: a three-way SARS check", "For last month, agree PAYE, UIF and SDL between the payroll, the EMP201 and the ledger."),
