@@ -104,6 +104,12 @@ CTA_PAYROLL = """<div class="cta-box">
   <a class="btn btn-primary" href="/payroll-check/">See the payroll check</a>
 </div>"""
 
+# Articles with "cta": "revenue" point at the revenue check instead.
+CTA_REVENUE = """<div class="cta-box">
+  <div><h2>Want your revenue books checked?</h2><p>Our revenue check proves your customer ledger, debtor control votes, billing data and cash book agree, at a fixed fee agreed before we start.</p></div>
+  <a class="btn btn-primary" href="/revenue-check/">See the revenue check</a>
+</div>"""
+
 
 def start_box(slug):
     """The free method: four steps the reader can take this month, shown before the CTA."""
@@ -143,7 +149,7 @@ for a in ARTICLES:
 {a['body']}
 {start_box(a['slug'])}
 <p class="note">General guidance only, not advice on any municipality's specific circumstances. Deadlines and requirements are set by the MFMA, its regulations and National Treasury circulars, which change: confirm the current version before relying on a date or threshold.</p>
-{CTA_PAYROLL if a.get('cta') == 'payroll' else CTA}
+{CTA_PAYROLL if a.get('cta') == 'payroll' else CTA_REVENUE if a.get('cta') == 'revenue' else CTA}
       </article>
     </div>
   </section>"""

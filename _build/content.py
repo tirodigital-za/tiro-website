@@ -14,6 +14,47 @@ House rules for anything written here:
 
 ARTICLES = [
     {
+        "slug": "four-books-that-must-agree",
+        "topic": "Revenue",
+        "title": "Four books that must agree before your revenue is believable",
+        "h1": "Four books that must agree <span>before your revenue is believable.</span>",
+        "lede": "Debtors that agree to the trial balance are not the same as debtors that agree to the customers. Where the four revenue books drift apart, and the monthly test that keeps them together.",
+        "date": "2026-12-11",
+        "minutes": 4,
+        "cta": "revenue",
+        "body": """
+<p>The audit reports for the year that ended on 30 June are now out, and for many municipalities receivables (the debtors figure) appear among the findings again. The finding usually starts with one question.</p>
+<p>Ask a municipal CFO whether the debtors figure in the annual financial statements is right, and the answer is usually yes: it agrees to the trial balance. Ask whether it agrees to the customers' accounts, month by month, to the cent, and the room goes quiet. That second question is where most receivables findings start.</p>
+
+<h2>The four books</h2>
+<p>A municipality's revenue sits in four places at once:</p>
+<ol>
+<li><strong>The customer ledger:</strong> every bill, receipt, interest charge and write-off, per account. This is what the ratepayer sees on the statement.</li>
+<li><strong>The debtor control votes in the general ledger:</strong> the totals the financial statements and the Treasury schedules are built from.</li>
+<li><strong>The billing source:</strong> the valuation roll, the services on each account, the meter readings and the tariffs council approved.</li>
+<li><strong>The cash book:</strong> what actually came into the bank.</li>
+</ol>
+<p>Revenue is credible when all four agree. Almost every finding in this area is one pair of them disagreeing.</p>
+
+<h2>Why they drift apart</h2>
+<p>The books don't drift apart in one big event. They drift through small, ordinary postings:</p>
+<ul>
+<li>An adjustment journal posted straight to a debtor control vote, without touching any customer account.</li>
+<li>A transaction code set up to move a balance from one debtor control to another, so the customer moves but the total doesn't.</li>
+<li>A rebate code that posts the wrong way round for a whole year.</li>
+<li>New customers saved without a customer group, so their balances belong to no control vote at all.</li>
+</ul>
+<p>Each one is small on the day. After a few years nobody can explain the difference line by line, and the auditor can't rely on the debtors figure.</p>
+
+<h2>The test is simple</h2>
+<p>At each month end, add up the customer ledger and add up the debtor control votes. They should be equal. If they aren't, the difference is made of specific transactions, and each one has a batch number, a posting date and a capture date. Find them, and you can fix them.</p>
+<p>Once someone has written the query, the test takes an hour. Doing it every month is what keeps a municipality out of trouble. Doing it for the first time after five years is a project.</p>
+
+<h2>Where to start</h2>
+<p>Start with the last month end. If the two totals agree, check the year end before it. If they don't, list the general ledger journals posted straight to the control votes this year: that list often explains a large part of the difference on its own. Then make the test a habit, with one line on the month-end checklist signed by the revenue manager.</p>
+""",
+    },
+    {
         "slug": "draft-budget-by-31-march",
         "topic": "Budgeting",
         "title": "Draft budget by 31 March: what to start in February",
@@ -366,6 +407,12 @@ ARTICLES = [
 
 # The free method at the end of each article: (heading, [(when, what), ...]).
 START = {
+    "four-books-that-must-agree": ("Start this month", [
+        ("Week 1: the last month end", "Total the customer ledger and the debtor control votes at the last month end, and write down the difference, even if it is zero."),
+        ("Week 2: the journals", "List every general ledger journal posted straight to a debtor control vote this year, with its batch number, date and who captured it."),
+        ("Week 3: the customers with no home", "List customer accounts with no customer group, and the transaction codes that move balances between debtor controls."),
+        ("Week 4: make it a habit", "Add the ledger-to-control test to the month-end checklist, signed by the revenue manager, with any difference explained."),
+    ]),
     "draft-budget-by-31-march": ("Start this month", [
         ("Week 1: build the baseline", "Take the full-year forecast from the mid-year assessment for every major revenue source and expenditure item, and use it as the starting point for the draft."),
         ("Week 2: cost the payroll", "Cost every filled post from the payroll, add only funded vacancies, and agree the number of posts to the approved staff establishment."),
