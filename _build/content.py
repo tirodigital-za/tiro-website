@@ -14,6 +14,108 @@ House rules for anything written here:
 
 ARTICLES = [
     {
+        "slug": "interest-on-arrears",
+        "topic": "Revenue",
+        "title": "Interest on arrears: the number auditors argue about most",
+        "h1": "Interest on arrears: <span>the number auditors argue about most.</span>",
+        "lede": "Interest is where the policy, the billing system and the debt book meet. Five questions your policy must answer, the warning signs to check, and the one-page memo that settles the argument.",
+        "date": "2026-12-11",
+        "minutes": 4,
+        "cta": "revenue",
+        "body": """
+<p>Municipal councils review the credit control and debt collection policy every year, usually alongside next year's budget, so the next few months are when the interest rules for the coming year are set. They deserve the attention: a municipality can be told in one audit that interest on arrears was not charged as the policy requires, and in the next that it was overstated and wrongly calculated. Both findings can be fair. Interest is where the policy, the billing system and the debt book meet, and small choices compound.</p>
+
+<h2>Five questions your policy must answer</h2>
+<p>Interest is only defensible if the credit control and debt collection policy, and the by-law behind it, answer these for each financial year:</p>
+<ol>
+<li><strong>What rate?</strong> A fixed rate, prime, or prime plus a margin?</li>
+<li><strong>Simple or compound?</strong> Is interest charged on earlier interest?</li>
+<li><strong>When does it start?</strong> From the due date, or a set number of days after it?</li>
+<li><strong>Who is excluded?</strong> Organs of state, indigent households, accounts under an arrangement?</li>
+<li><strong>Is there a cap?</strong> The common-law <em>in duplum</em> rule generally stops arrear interest growing once it equals the unpaid capital, and a policy may set a lower cap. Take legal advice on how it applies to your accounts.</li>
+</ol>
+<p>If the system charges something the policy doesn't say, the auditor will find it.</p>
+
+<h2>Warning signs you can check today</h2>
+<ul>
+<li><strong>Interest charged this year is higher than the rates billed this year.</strong> Possible, but it needs an explanation.</li>
+<li><strong>Interest on accounts with a nil valuation or a nil tariff.</strong> That is usually a set-up error.</li>
+<li><strong>Interest on organs of state</strong> when the policy excludes them, or none when it includes them.</li>
+<li><strong>A rate that changed mid-year</strong> without a council resolution behind it.</li>
+</ul>
+
+<h2>The one-page memo</h2>
+<p>The best defence costs a day. Write one page per year: the policy clause, the rate used, simple or compound, and the exclusions. Then recalculate two real accounts by hand, one ordinary and one with a long arrears history, and show that they agree with the system. Put the memo in the audit file before the auditor asks.</p>
+
+<h2>Make it configuration, not habit</h2>
+<p>Interest rules should live in the system as settings taken from that year's policy, kept year by year, and shown on the statement. When the policy changes, the setting changes. Nobody should have to remember.</p>
+""",
+    },
+    {
+        "slug": "revenue-in-the-monthly-data-string",
+        "topic": "Revenue",
+        "title": "Not every rand in your bank is a grant: revenue in the monthly data string",
+        "h1": "Not every rand in your bank is a grant: <span>revenue in the monthly data string.</span>",
+        "lede": "Treasury builds your monthly cash flow from the data string, not the bank statement. How a receipts account can label your own revenue as grant money, and the quick test that shows it.",
+        "date": "2026-12-11",
+        "minutes": 4,
+        "cta": "revenue",
+        "body": """
+<p>In January the section 72 mid-year assessment will compare the first six months of the year with the budget, and the cash flow it uses comes from the monthly data strings already submitted. National Treasury builds a municipality's monthly cash flow from the data string, not from the bank statement, so how each receipt is classified in the string decides what the cash flow says. Revenue errors show up there in ways that look like grant errors.</p>
+
+<h2>The receipts account that labels everything</h2>
+<p>Many municipalities run one bank account for receipts. If that account is linked to a single grant's fund, every rand paid into it is reported as that grant: rates collections, VAT refunds from SARS, refunds from suppliers and deposits nobody has allocated yet. The cash flow then shows operating grants received far above what was actually transferred. Meanwhile the property rates collected, the very money the municipality is trying to grow, hardly appear.</p>
+<p><strong>The fix:</strong> classify each receipt by what it really is (its contra account), and correct the link at the source so that next month is right without hand work.</p>
+
+<h2>Moving money to an investment is not a cash flow</h2>
+<p>Moving money from the bank to a call account, or back, is neither income nor spending. If both sides carry a grant's fund, the schedules read one side as a grant received and the other as a payment reversed. Linking investment transfers to the non-funding transactions fund stops it.</p>
+
+<h2>Rates billed only at year end</h2>
+<p>If rates reach the ledger once a year, the monthly schedules show nil property rates revenue for eleven months, and Treasury notices. Billing monthly from the valuation roll fixes it, and gives the CFO a real collection rate every month.</p>
+
+<h2>Unallocated deposits</h2>
+<p>An unallocated deposit is a ratepayer who paid but whose statement still shows the debt, and revenue the municipality can't report properly. Age them and clear them every week.</p>
+
+<h2>A quick test</h2>
+<p>Compare operating grants received in your cash flow, year to date, with the grant register. If the cash flow is higher, something else is being labelled as a grant, and it is very likely your own revenue.</p>
+""",
+    },
+    {
+        "slug": "property-category-and-the-afs-note",
+        "topic": "Revenue",
+        "title": "The total is right and the AFS note is wrong: why the property category matters",
+        "h1": "The total is right and the AFS note is wrong: <span>why the property category matters.</span>",
+        "lede": "A billing run can produce exactly the right total and still be wrong, when properties are billed under the wrong category. How it happens, and the check that catches it before the next billing run.",
+        "date": "2026-12-11",
+        "minutes": 4,
+        "cta": "revenue",
+        "body": """
+<p>Next year's rates and tariffs are set with the budget in the coming months, and each rate applies to a property category. That makes this a good time to check that billing actually follows the categories on the valuation roll, because a billing run can produce exactly the right total and still be wrong. It happens when properties are billed under the wrong category.</p>
+
+<h2>How the category flows through the books</h2>
+<p>Every property on the valuation roll has a category: residential, business, agricultural, state-owned, vacant land and so on. In the billing system each category has its own transaction code, and each code posts to its own revenue account and debtor control. From there the category reaches:</p>
+<ul>
+<li>the property rates note in the annual financial statements;</li>
+<li>the debtors by category, and the impairment;</li>
+<li>the property rates tables in the budget and monthly schedules sent to National Treasury.</li>
+</ul>
+<p>If state-owned property is billed on the vacant-land code, all three are wrong, even though the total agrees.</p>
+
+<h2>How it goes wrong</h2>
+<p>The usual cause is a spreadsheet in the middle. Someone exports the roll, works out the rates, and maps each category to a transaction code by hand to build the import file. One wrong row in that mapping table repeats on every property in the category, every year it is used.</p>
+
+<h2>How to prevent it</h2>
+<ul>
+<li><strong>Let the roll pick the code.</strong> The category on the valuation roll should choose the transaction code automatically, through one mapping table kept in the system and approved once.</li>
+<li><strong>Test the mapping before every billing run.</strong> For each category, total the billing by transaction code. Each category should land on its own code only.</li>
+<li><strong>Reconcile by category, not only in total,</strong> at year end: roll value times the rate, less rebates, per category, against revenue per category.</li>
+</ul>
+
+<h2>A quick check</h2>
+<p>Take last year's billing and group it by valuation roll category and transaction code. Any category spread over more than one code, or any code holding more than one category, is worth a question.</p>
+""",
+    },
+    {
         "slug": "rebilling-property-rates-eight-rules",
         "topic": "Revenue",
         "title": "Re-billing years of property rates: eight rules before you press import",
@@ -448,6 +550,24 @@ ARTICLES = [
 
 # The free method at the end of each article: (heading, [(when, what), ...]).
 START = {
+    "interest-on-arrears": ("Start this month", [
+        ("Week 1: the policy", "Read this year's credit control policy and by-law and write down the rate, simple or compound, the start date, the exclusions and any cap."),
+        ("Week 2: the system", "Compare each of those answers with the interest settings in the billing system, and list every difference."),
+        ("Week 3: two accounts by hand", "Recalculate interest on one ordinary account and one with a long arrears history, and check both against the system."),
+        ("Week 4: the memo", "Write the one-page memo for the audit file, and raise any policy gaps for the review that goes to council with next year's budget."),
+    ]),
+    "revenue-in-the-monthly-data-string": ("Start this month", [
+        ("Week 1: the quick test", "Compare operating grants received in the year-to-date cash flow with the grant register, and write down the difference."),
+        ("Week 2: the receipts account", "Check which fund the receipts bank account is linked to, and list the kinds of receipt that pass through it."),
+        ("Week 3: investments and deposits", "Check how transfers to and from investment accounts are classified, and age the unallocated deposits."),
+        ("Week 4: fix at the source", "Correct the links in the system before the next month's string, so the fix doesn't depend on manual corrections."),
+    ]),
+    "property-category-and-the-afs-note": ("Start this month", [
+        ("Week 1: the quick check", "Group last year's billing by valuation roll category and transaction code, and list any category on more than one code."),
+        ("Week 2: the mapping", "Find where the category-to-code mapping lives, in the system or in a spreadsheet, and who last changed it."),
+        ("Week 3: by category", "For each category, compare roll value times the rate, less rebates, with the revenue posted, and explain the differences."),
+        ("Week 4: lock it in", "Move the mapping into the system, have it approved, and add the category test to the checklist for every billing run."),
+    ]),
     "rebilling-property-rates-eight-rules": ("Start this month", [
         ("Week 1: the copy", "Restore a recent backup under a new name on a test server, and agree the line count and ledger total with whoever is building the files."),
         ("Week 2: the codes and the deletes", "Check every transaction code in the files exists with its reversal, and prove every line to be removed against the ledger."),
