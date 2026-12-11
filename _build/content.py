@@ -14,6 +14,47 @@ House rules for anything written here:
 
 ARTICLES = [
     {
+        "slug": "rebilling-property-rates-eight-rules",
+        "topic": "Revenue",
+        "title": "Re-billing years of property rates: eight rules before you press import",
+        "h1": "Re-billing years of property rates: <span>eight rules before you press import.</span>",
+        "lede": "When the audit finds rates were billed wrongly for years, the honest fix is to reverse and bill again. It is also one of the riskiest things you can do to a ledger. The rules that keep it safe.",
+        "date": "2026-12-11",
+        "minutes": 5,
+        "cta": "revenue",
+        "body": """
+<p>If the audit report that has just come out found that property rates were billed wrongly for several years, the honest response is to reverse the old billing and bill again from the valuation roll. It is also one of the riskiest things a finance department can do to its ledger. Tens of thousands of lines go in, balances going back years change, and one wrong file can undo a year of work.</p>
+<p>These are the rules we use.</p>
+
+<h2>1. Never work on the live database first</h2>
+<p>Restore a recent backup under a new name, on a server running the same or a newer database version (backups only restore forward). Load the files there first, and only there.</p>
+
+<h2>2. Agree the "before" figures</h2>
+<p>Before loading anything, count the lines and total the ledger on the copy. If a vendor built the files, their "before" figures must match yours to the cent. If they don't, you are not working on the same data, and nothing after that can be trusted.</p>
+
+<h2>3. Check every file is the file that was sent</h2>
+<p>Ask the vendor for a list of file fingerprints (SHA-256 hashes) and check them. It proves no file was changed or cut short on the way.</p>
+
+<h2>4. Every reversal must point at the line it reverses</h2>
+<p>A reversal labelled only with a year can reverse the wrong year, or the same year twice. A reversal that names the exact line it cancels can't.</p>
+
+<h2>5. Prove the deletes before you delete</h2>
+<p>Check that every line to be removed exists, belongs to the right account, date and amount, and has an exact general ledger twin. Then list the lines you are keeping that were allocated against lines you are removing: those allocations will be orphaned, and someone has to decide what happens to them.</p>
+
+<h2>6. Make sure every code exists, including its reversal</h2>
+<p>An import that uses a transaction code the system doesn't have will fail halfway or, worse, post to a default account. Every billing code needs its reversal twin set up before the load.</p>
+
+<h2>7. Correct in the open year, and know what else changes</h2>
+<p>Post the corrections in the current open period, never into a closed, audited year. The effect on earlier years is shown in the financial statements as a correction of a prior-period error (GRAP 3), agreed with the auditor. A re-billing also moves revenue, the accumulated surplus, often VAT and the figures already reported to National Treasury. These are decisions for the CFO and, where the financial statements are under audit, for the auditor. List the effects before you load. Don't let anyone discover them afterwards.</p>
+
+<h2>8. Go live only with written approval</h2>
+<p>Run the whole load a second time on a fresh copy of live, just before go-live, to catch anything posted since the first backup. Then load live with a full backup taken, users off the system and the CFO's approval in writing.</p>
+
+<h2>After the load</h2>
+<p>Rebuild the customer balances in the system (most financial systems keep a stored balance per customer), then run the age analysis, the trial balance, a sample of statements, the VAT report and a test billing run for the next month. If the test billing run fails, you have found out on a copy, not in front of ratepayers.</p>
+""",
+    },
+    {
         "slug": "four-books-that-must-agree",
         "topic": "Revenue",
         "title": "Four books that must agree before your revenue is believable",
@@ -407,6 +448,12 @@ ARTICLES = [
 
 # The free method at the end of each article: (heading, [(when, what), ...]).
 START = {
+    "rebilling-property-rates-eight-rules": ("Start this month", [
+        ("Week 1: the copy", "Restore a recent backup under a new name on a test server, and agree the line count and ledger total with whoever is building the files."),
+        ("Week 2: the codes and the deletes", "Check every transaction code in the files exists with its reversal, and prove every line to be removed against the ledger."),
+        ("Week 3: the effects", "Write down what the load changes: revenue, the accumulated surplus, VAT and the figures already reported, and agree the treatment with the CFO and the auditor."),
+        ("Week 4: the rehearsal", "Run the full load on the copy, then the age analysis, trial balance, statements and a test billing run, before anyone asks for live."),
+    ]),
     "four-books-that-must-agree": ("Start this month", [
         ("Week 1: the last month end", "Total the customer ledger and the debtor control votes at the last month end, and write down the difference, even if it is zero."),
         ("Week 2: the journals", "List every general ledger journal posted straight to a debtor control vote this year, with its batch number, date and who captured it."),
