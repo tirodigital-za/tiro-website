@@ -14,6 +14,221 @@ House rules for anything written here:
 
 ARTICLES = [
     {
+        "slug": "seven-steps-of-a-conditional-grant",
+        "topic": "Grants",
+        "title": "The seven steps of a conditional grant, and where municipalities lose money",
+        "h1": "The seven steps of a conditional grant, <span>and where municipalities lose money.</span>",
+        "lede": "A conditional grant is not income when it arrives. The seven steps from allocation to roll-over, the four places money is lost, and the monthly habit that makes year end a formality.",
+        "date": "2026-12-12",
+        "minutes": 5,
+        "cta": "grant",
+        "body": """
+<p>In January the section 72 mid-year assessment will compare each municipality's grant spending with its plan, and slow spenders get warned. Very often the spending is fine and the books are not. A conditional grant is not income when it arrives: it is money the municipality holds for the purpose it was given for, until the work is done. Most grant problems come from treating it as income too early, or from losing track of one of its steps.</p>
+
+<h2>The seven steps</h2>
+<ol>
+<li><strong>Allocation.</strong> The Division of Revenue Act (DoRA) or the provincial gazette names the grant and the amount. Use the exact name: it is how Treasury and the auditor will look for it.</li>
+<li><strong>Receipt.</strong> The national or provincial department pays a tranche. The cash goes into the bank, and the ledger records a <strong>liability</strong>, unspent conditional grants. No revenue yet.</li>
+<li><strong>Spending.</strong> The contractor's work is certified, the project management unit (PMU) is paid, stipends are paid. Each cost goes on the grant's own fund: capital work on the capital fund, running costs on the operating fund.</li>
+<li><strong>Conditions met.</strong> Each month, the spending that meets the grant's conditions moves the same amount from the liability to grant revenue. This is the step Treasury reads to see how much you spent.</li>
+<li><strong>Retentions.</strong> Part of each certificate is held back until the work is complete. It is part of the cost on the day the work is certified, even though it is paid later.</li>
+<li><strong>Year end.</strong> What is left (cash received less conditions met) is the unspent grant. It must be backed by cash in the bank.</li>
+<li><strong>Roll-over or surrender.</strong> Unspent money can be kept only if National Treasury approves a roll-over, backed by commitments and cash. Otherwise it must be returned, usually by withholding it from the equitable share.</li>
+</ol>
+
+<h2>Where the money is lost</h2>
+<ul>
+<li><strong>Step 2 skipped:</strong> the whole allocation goes straight to revenue. The financial statements overstate income and understate what is owed, and a roll-over application has nothing to stand on.</li>
+<li><strong>Step 4 missing or cleared:</strong> the work is done but Treasury's schedules show nil spent. Next year's allocation and any roll-over are at risk. (More in <a href="/insights/treasury-says-we-did-not-spend-our-grant/">why the schedule can show nil</a>.)</li>
+<li><strong>Step 3 on the wrong fund:</strong> capital work on an operating fund, or stipends on the equitable share. The grant looks underspent and the equitable share looks overspent.</li>
+<li><strong>Step 6 not cash-backed:</strong> the unspent money was used for something else. That is an audit finding, and often a refused roll-over.</li>
+</ul>
+
+<h2>A monthly habit beats a year-end rescue</h2>
+<p>One reconciliation per grant per month (grant register, bank and ledger), one conditions-met journal, and a look at Treasury's grant schedules after every upload. Year end then becomes a formality.</p>
+""",
+    },
+    {
+        "slug": "treasury-says-we-did-not-spend-our-grant",
+        "topic": "Grants",
+        "title": "\"Treasury says we didn't spend our grant.\" Why the schedule can show nil when the work is done",
+        "h1": "\"Treasury says we didn't spend our grant.\" <span>Why the schedule can show nil when the work is done.</span>",
+        "lede": "The bridge is built, the contractor is paid, and Treasury's grant schedule says nil. Usually the spending is real and one ledger entry is missing. Three ways it goes missing, and the fix.",
+        "date": "2026-12-12",
+        "minutes": 4,
+        "cta": "grant",
+        "body": """
+<p>It is one of the most frustrating messages a CFO can receive, and January, when the mid-year assessment compares grant spending with the plan, is when it hurts most: the bridge is built, the contractor is paid, and Treasury's grant schedule says the grant is unspent. Usually the spending is real. What is missing is one ledger entry.</p>
+
+<h2>How Treasury reads "spent"</h2>
+<p>In the monthly data string, the unspent grant liability has separate parts: money <strong>received</strong>, and money <strong>transferred to revenue</strong> as conditions are met. Treasury's grant expenditure schedule reads the second part. If it is empty, the grant shows nil spent, however much was paid to contractors.</p>
+
+<h2>Three ways the transfer goes missing</h2>
+<ol>
+<li><strong>The grant went straight to revenue.</strong> The receipt was recorded as income on day one. The liability never existed, so nothing was ever "transferred to revenue".</li>
+<li><strong>The liability was "tidied up".</strong> Someone posted a journal to bring the unspent balance to nil, clearing the transferred-to-revenue part along with it. The balance looks tidy and the schedule shows nil.</li>
+<li><strong>Both parts point to the same line.</strong> In the mapping between the ledger and the mSCOA chart, the receipt account and the conditions-met account were linked to the same item. Receipt and spending cancel out.</li>
+</ol>
+
+<h2>The fix</h2>
+<ul>
+<li>Keep both parts of the liability, receipts and transferred to revenue. Never clear the account to nil.</li>
+<li>Post one conditions-met journal per grant per month, equal to the certified spending.</li>
+<li>Check the mapping: each part must reach its own item in the chart.</li>
+<li>After each upload, compare grant revenue in the financial performance schedule (C4) with spending in the grant expenditure schedule (SC7), grant by grant. They should agree.</li>
+</ul>
+
+<h2>Why it matters</h2>
+<p>Treasury uses this data to judge spending performance, decide roll-overs and, in the end, set future allocations. A municipality that spends well but reports nil is treated as one that doesn't spend. The <a href="/insights/seven-steps-of-a-conditional-grant/">seven steps of a conditional grant</a> show where this entry sits in the life of a grant.</p>
+""",
+    },
+    {
+        "slug": "certificates-retentions-and-vat",
+        "topic": "Grants",
+        "title": "Payment certificates, retentions and VAT: how an infrastructure grant project should reach the ledger",
+        "h1": "Payment certificates, retentions and VAT: <span>how a grant project should reach the ledger.</span>",
+        "lede": "Most infrastructure grant spending enters the books through one document, the engineer's payment certificate. How to book it, five checks before you pay, and why VAT makes the schedules differ.",
+        "date": "2026-12-12",
+        "minutes": 5,
+        "cta": "grant",
+        "body": """
+<p>As the year moves towards June, certificates and retentions on infrastructure projects pile up, and most grant spending, from the Municipal Infrastructure Grant (MIG) and others, enters the books through one document: the engineer's payment certificate. Get each certificate right and the grant almost reconciles itself. Get it wrong and the error repeats in the asset register, the grant register, the financial statements and Treasury's schedules.</p>
+
+<h2>What a certificate says</h2>
+<p>A payment certificate shows the value of work done to date, less what earlier certificates already paid, less the <strong>retention</strong> held back (a percentage set in the contract), plus VAT. The contractor then invoices that amount.</p>
+
+<h2>How it should be booked</h2>
+<ul>
+<li><strong>The full value of work certified this time</strong> goes to work in progress on the project, on the grant's <strong>capital fund</strong>, with the function of the asset being built (roads, halls, water), not wherever the budget happens to sit.</li>
+<li><strong>VAT</strong> goes to the input VAT account used for capital spending, not the general VAT control.</li>
+<li><strong>The retention</strong> is credited to retentions payable. It is part of the asset's cost now, even though it is paid later.</li>
+<li><strong>The net amount</strong> is the creditor, paid from the grant's bank account.</li>
+</ul>
+
+<h2>Five checks before you pay</h2>
+<ol>
+<li>Does the certificate name the same project as the invoice and the booking? Read the certificate, not the register.</li>
+<li>Is it booked once? A certificate captured both as an expense and against a liability is paid twice on paper.</li>
+<li>Is it paid from the right grant's bank account?</li>
+<li>Is the retention accrued?</li>
+<li>Is the VAT on the capital input VAT account?</li>
+</ol>
+
+<h2>Retentions paid in a later year</h2>
+<p>When a retention is released, the payment is cash going out this year, but the cost belonged to the year the work was certified. Don't count it as this year's grant spending in the register. It shows in the cash flow's capital payments, not in this year's conditions met.</p>
+
+<h2>Why VAT makes the schedules look different</h2>
+<p>Treasury's capital funding schedule (C5) shows the asset cost without VAT, while grant revenue in C4 often follows the grant programme's own reporting, which includes VAT. The two then differ by about the VAT. That is expected, as long as you can show it.</p>
+""",
+    },
+    {
+        "slug": "one-grant-six-schedules",
+        "topic": "Grants",
+        "title": "One grant, six schedules: making \"transfers and subsidies\" make sense",
+        "h1": "One grant, six schedules: <span>making \"transfers and subsidies\" make sense.</span>",
+        "lede": "A grant appears in at least six places in Treasury's monthly schedules. What each one measures, six tests a finance team can run, and the other \"transfers and subsidies\" line that catches people out.",
+        "date": "2026-12-12",
+        "minutes": 5,
+        "cta": "grant",
+        "body": """
+<p>Every month the provincial treasury reviews each municipality's data string, and grants are among the most visible items in it. A grant appears in at least six places in the monthly schedules. When they disagree, reviewers ask questions, and every question costs the finance team a day. They agree when each schedule is read for what it actually measures.</p>
+
+<h2>What each schedule measures</h2>
+<table>
+<tr><th>Schedule</th><th>What it shows for grants</th></tr>
+<tr><td>C4, revenue: transfers and subsidies</td><td>Equitable share plus grants earned (conditions met), operating and capital separately</td></tr>
+<tr><td>C5, capital funding: transfers recognised</td><td>Capital spending funded by grants, <strong>without VAT</strong></td></tr>
+<tr><td>C6, financial position: unspent conditional grants</td><td>Cash received less conditions met</td></tr>
+<tr><td>C7, cash flow: receipts</td><td>Cash actually received per type of grant</td></tr>
+<tr><td>C7, cash flow: capital assets</td><td>Capital payments in cash, <strong>with VAT</strong>, including retentions released</td></tr>
+<tr><td>SC6 and SC7</td><td>Receipts and spending per grant</td></tr>
+</table>
+
+<h2>Six tests a finance team can run</h2>
+<ol>
+<li><strong>C5:</strong> capital spending equals capital funding every month. A gap usually means a capital project sits on an operating fund.</li>
+<li><strong>C4 capital transfers against C5 grant funding:</strong> they differ by about the VAT. Any other gap needs a reason.</li>
+<li><strong>SC7 spending equals C4 grant revenue,</strong> per grant.</li>
+<li><strong>C7 grant receipts equal SC6 and the grant register.</strong> If C7 shows more operating grants than were actually transferred, other receipts are being labelled as a grant (<a href="/insights/revenue-in-the-monthly-data-string/">more on that here</a>).</li>
+<li><strong>C6 unspent equals received less conditions met,</strong> and the cash on grant funds covers it.</li>
+<li><strong>C7 capital payments exceed C5 capital spending</strong> by roughly the VAT and the retentions paid.</li>
+</ol>
+
+<h2>The other "transfers and subsidies"</h2>
+<p>C4 has a transfers and subsidies line on the <strong>expenditure</strong> side too. It is for money the municipality gives away: to households, organisations or a municipal entity. It has nothing to do with grants received. Staff costs, PMU costs or contracted services mapped there show as spending against a nil budget, which reads as unauthorised expenditure.</p>
+
+<h2>Past months stay as submitted</h2>
+<p>Treasury keeps each month as it was uploaded. Fixing a mapping fixes the future; past months need a one-off correction in the current upload, with a note to the reviewer explaining why this month looks unusual.</p>
+""",
+    },
+    {
+        "slug": "capital-or-operating-grant-spending",
+        "topic": "Grants",
+        "title": "Capital or operating? Funds, functions and PMU costs in grant spending",
+        "h1": "Capital or operating? <span>Funds, functions and PMU costs in grant spending.</span>",
+        "lede": "Many grants have a capital side and an operating side. Putting each cost on the right fund, function and project decides whether the schedules make sense, and the adjustments budget is the time to line them up.",
+        "date": "2026-12-12",
+        "minutes": 4,
+        "cta": "grant",
+        "body": """
+<p>February's <a href="/insights/adjustments-budget-what-it-can-fix/">adjustments budget</a> is the chance to line the budget up with where grant spending actually sits. Many grants have two sides: capital, for building assets, and operating, for running the project. Infrastructure grants allow a small share for the project management unit (PMU), and disaster grants can fund repairs or new structures. Putting each cost on the right side, and the right function, decides whether the schedules make sense.</p>
+
+<h2>Capital or operating fund</h2>
+<ul>
+<li><strong>Contractor certificates for assets</strong> go on the grant's <strong>capital</strong> fund. If they sit on the operating fund, the capital funding schedule shows capital spending with no source of funding.</li>
+<li><strong>PMU salaries and running costs</strong> go on the grant's <strong>operating</strong> fund. They are operating spending, not capital, and never "transfers and subsidies".</li>
+<li><strong>Stipends</strong> (for example under a public works programme) go on that grant's fund, up to the amount received. On the equitable share they make the grant look unspent.</li>
+</ul>
+
+<h2>The function follows the asset</h2>
+<p>A road belongs to road transport, a hall to community halls, a sports ground to sport and recreation, even if the whole grant budget was placed under planning and development. Book to the true function, then move the budget the same way in the adjustments budget. Until then the schedules show variances by function. That is honest, and it is explainable.</p>
+
+<h2>Projects from templates</h2>
+<p>When grant projects are set up from a template, check the project code on every line. Spending can land on unrelated projects copied from the template, and nobody notices until year end.</p>
+
+<h2>A quick monthly check</h2>
+<p>For each grant, list this month's spending by fund, function and project. Every line should be on the grant's own fund, the asset's function and a registered project. Anything else is a question for that day, not for year end.</p>
+""",
+    },
+    {
+        "slug": "unspent-grants-and-roll-overs",
+        "topic": "Grants",
+        "title": "Unspent grants and roll-overs: what to have ready before year end",
+        "h1": "Unspent grants and roll-overs: <span>what to have ready before year end.</span>",
+        "lede": "Municipalities lose grant money they meant to spend because the unspent balance was wrong, the cash wasn't there or the commitments couldn't be proven. What a roll-over needs, and why to start in April.",
+        "date": "2026-12-12",
+        "minutes": 4,
+        "cta": "grant",
+        "body": """
+<p>Every year some municipalities lose grant money they had every intention of spending. Not because the projects stopped, but because the unspent balance was wrong, it wasn't backed by cash, or the roll-over application couldn't prove the commitments. The work for a roll-over starts months before 30 June.</p>
+
+<h2>Get the unspent number right</h2>
+<p>Unspent is <strong>cash received less conditions met</strong>. Not the allocation less spending: a tranche not yet paid isn't unspent money. Measure it per grant from the ledger, and check it against the grant register and the bank.</p>
+<p>Watch for spending that doesn't belong to this year:</p>
+<ul>
+<li>retentions and fees from last year's certificates, paid this year;</li>
+<li>certificates captured twice;</li>
+<li>costs booked to the wrong grant or the wrong project.</li>
+</ul>
+
+<h2>Make sure the cash is there</h2>
+<p>Unspent grants must be cash-backed. If the bank balance on the grant's funds is below the unspent liability, the money was used for something else. That is an audit finding, and it weakens any roll-over request.</p>
+
+<h2>Prepare the roll-over evidence early</h2>
+<p>A roll-over application needs:</p>
+<ul>
+<li>the unspent amount per grant, reconciled;</li>
+<li>the commitments: signed contracts, appointment letters and certificates showing the work under way;</li>
+<li>proof that the cash is available;</li>
+<li>the submission date Treasury requires (check the current Division of Revenue Act and Treasury's circular for the year).</li>
+</ul>
+<p>Start in April, not August. By then the certificates are in, the contracts are known, and there is time to fix the ledger.</p>
+
+<h2>If it's refused</h2>
+<p>Unspent money that isn't rolled over must be returned, usually by withholding it from the next equitable share transfer. Budget for that, and find out why the application failed before the next year end.</p>
+""",
+    },
+    {
         "slug": "interest-on-arrears",
         "topic": "Revenue",
         "title": "Interest on arrears: the number auditors argue about most",
@@ -550,6 +765,42 @@ ARTICLES = [
 
 # The free method at the end of each article: (heading, [(when, what), ...]).
 START = {
+    "seven-steps-of-a-conditional-grant": ("Start this month", [
+        ("Week 1: the register", "List every grant for this year with its exact DoRA or gazette name, the allocation and the tranches received to date."),
+        ("Week 2: three numbers", "For each grant, compare receipts in the register, the bank and the ledger, and write down any difference."),
+        ("Week 3: conditions met", "Check that a conditions-met journal was posted every month this year, equal to the certified spending."),
+        ("Week 4: the cash", "Compare each grant's unspent balance with the cash available to back it, and raise any shortfall with the CFO now."),
+    ]),
+    "treasury-says-we-did-not-spend-our-grant": ("Start this month", [
+        ("Week 1: the schedule", "For each grant, compare spending in the latest SC7 with the certified spending in the grant register."),
+        ("Week 2: the liability", "Check that the unspent grant liability still has its two parts, receipts and transferred to revenue, and that neither was cleared."),
+        ("Week 3: the mapping", "Confirm the receipt and conditions-met accounts map to different items in the mSCOA chart."),
+        ("Week 4: the habit", "Post the missing conditions-met journals in the current month and add the C4 to SC7 comparison to the checklist for every upload."),
+    ]),
+    "certificates-retentions-and-vat": ("Start this month", [
+        ("Week 1: three certificates", "Take three recent certificates and trace each one to its invoice, booking, payment and retention."),
+        ("Week 2: once only", "List the certificates captured both as an expense and against a liability, and the ones paid from the wrong grant's account."),
+        ("Week 3: retentions and VAT", "Check that every retention is accrued and that VAT on capital certificates sits on the capital input VAT account."),
+        ("Week 4: before payment", "Add the five checks to the payment approval for every certificate, signed by the person who approves it."),
+    ]),
+    "one-grant-six-schedules": ("Start this month", [
+        ("Week 1: C5", "For the latest month, compare capital spending with capital funding in C5, and list the projects behind any gap."),
+        ("Week 2: C4 and SC7", "Compare grant revenue in C4 with spending in SC7, grant by grant, and explain every difference other than VAT."),
+        ("Week 3: receipts and unspent", "Agree C7 grant receipts to SC6 and the grant register, and C6 unspent to cash received less conditions met."),
+        ("Week 4: the expenditure line", "Check what is mapped to transfers and subsidies on the expenditure side, and move anything that isn't money given away."),
+    ]),
+    "capital-or-operating-grant-spending": ("Start this month", [
+        ("Week 1: by fund", "List this year's spending for each grant by fund, and find capital work on an operating fund or stipends on the equitable share."),
+        ("Week 2: by function", "Compare the function each grant project is booked to with the asset it builds."),
+        ("Week 3: by project", "Check the project code on every grant line, especially projects set up from a template."),
+        ("Week 4: the adjustments budget", "Move the budget to the true fund and function in the adjustments budget, with a short note for council on why."),
+    ]),
+    "unspent-grants-and-roll-overs": ("Start this month", [
+        ("Week 1: the number", "Calculate unspent per grant as cash received less conditions met, and agree it to the register and the bank."),
+        ("Week 2: this year's spending only", "Remove last year's retentions and fees, double-captured certificates and costs on the wrong grant from this year's spending."),
+        ("Week 3: the cash", "Compare the cash on each grant's funds with its unspent liability, and raise any shortfall with the CFO."),
+        ("Week 4: the evidence file", "Start a roll-over file per grant: contracts, appointment letters, certificates and the cash proof, ready before year end."),
+    ]),
     "interest-on-arrears": ("Start this month", [
         ("Week 1: the policy", "Read this year's credit control policy and by-law and write down the rate, simple or compound, the start date, the exclusions and any cap."),
         ("Week 2: the system", "Compare each of those answers with the interest settings in the billing system, and list every difference."),
@@ -1002,6 +1253,138 @@ REVENUE_CHECK = {
       <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:26px">
         <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Billing%20and%20revenue%20reconciliation%20quote">Ask for a quote</a>
         <a class="btn btn-ghost" href="/Tiro-Digital-Revenue-Self-Check.pdf" download>Download the free self-check (PDF)</a>
+      </div>
+    </div>
+  </section>""",
+}
+
+
+GRANT_CHECK = {
+    "title": "Municipal grant management and reconciliation",
+    "page_title": "Grant management and reconciliation | Tiro Digital",
+    "date": "2026-12-12",
+    "lede": "We take each conditional grant through its whole life cycle, prove the grant register, the ledger and the bank agree, and make Treasury's schedules show the work you actually did.",
+    "body": """  <section class="page-hero on-dark">
+    <div class="wrap">
+      <div class="eyebrow">Grant management &amp; reconciliation</div>
+      <h1>The work is done. <span>Does Treasury see it?</span></h1>
+      <p class="lead">We take each conditional grant through its whole life cycle, from allocation to roll-over, and prove that the grant register, the ledger and the bank give the same three numbers: received, spent and still owed. Then we make Treasury's schedules tell the same story.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Grant%20reconciliation%20check">Book a grant reconciliation check</a>
+        <a class="btn btn-ghost" href="/Tiro-Digital-Grant-Self-Check.pdf" download>Free self-check (PDF)</a>
+      </div>
+      <p style="color:#C9D6E3;margin-top:18px;font-size:15px">Not sure yet? Our free one-page self-check asks seven questions your finance team can answer from its own reports. Two or more worrying answers, and the grant books probably don't agree.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid2" style="align-items:start">
+      <div class="prose">
+        <div class="eyebrow">The problem</div>
+        <h2 style="margin-top:12px">Seven steps, three numbers</h2>
+        <p>A conditional grant passes through <a href="/insights/seven-steps-of-a-conditional-grant/" style="color:var(--teal-dark);font-weight:600">seven steps</a>: allocation, receipt, spending, conditions met, retentions, year end and roll-over or surrender. At every step, the grant register, the ledger and the bank should agree on what was received, what was spent and what is still owed.</p>
+        <p>When they don't, it shows as a grant Treasury says you didn't spend, an audit finding on unspent grants, a capital funding schedule that doesn't balance, or a roll-over that is refused and withheld from the equitable share.</p>
+      </div>
+      <div class="box">
+        <h3>Signs you need one</h3>
+        <ul>
+          <li>Treasury's grant schedule shows nil or low spending while projects are visibly built</li>
+          <li>An audit finding on unspent conditional grants or cash-backing</li>
+          <li>The grant register never agrees to the ledger</li>
+          <li>Capital spending and its funding don't agree in the monthly schedules</li>
+          <li>Nobody is sure how retentions and VAT on certificates should be booked</li>
+          <li>A roll-over refused, or nobody sure the next one will be approved</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="what-you-get" class="mist">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">What we check</div>
+        <h2>Every grant, every step. One fix list with owners.</h2>
+        <p>Each difference is traced to the receipt, certificate or journal behind it, ranked by its effect, and given an owner: your budget and treasury office, the PMU or the finance team.</p>
+      </div>
+      <div class="chapters">
+        <div><div><h3>Receipts</h3><p>Every tranche agreed to the allocation, the bank and the grant register, per grant.</p></div></div>
+        <div><div><h3>Certificates</h3><p>Every payment certificate walked from engineer to invoice, booking and payment, once only.</p></div></div>
+        <div><div><h3>Retentions</h3><p>Retentions accrued when the work is certified, and releases kept out of this year's spending.</p></div></div>
+        <div><div><h3>VAT</h3><p>VAT on capital certificates on the right account, and the VAT difference between the schedules explained.</p></div></div>
+        <div><div><h3>Conditions met</h3><p>Grant revenue recognised every month, equal to the certified spending, never cleared to nil.</p></div></div>
+        <div><div><h3>Fund, function, project</h3><p>Capital work on capital funds, PMU costs on operating funds, and every cost on the asset's function.</p></div></div>
+        <div><div><h3>Unspent and cash</h3><p>Unspent equal to cash received less conditions met, and backed by cash on the grant's funds.</p></div></div>
+        <div><div><h3>Treasury's schedules</h3><p>C4, C5, C6, C7, SC6 and SC7 tested to tell one story for every grant.</p></div></div>
+        <div><div><h3>Roll-over evidence</h3><p>Commitments, contracts and certificates ready for the roll-over application before year end.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid2" style="align-items:start">
+      <div class="box">
+        <h3>What you receive</h3>
+        <ul>
+          <li>For every grant: received, spent and owed, agreed across the register, ledger and bank</li>
+          <li>A ranked fix list, with an owner for each item</li>
+          <li>Correcting journals staged and proven for your officials to approve and post</li>
+          <li>The effect on Treasury's grant schedules, month by month</li>
+          <li>A one-hour briefing for the CFO</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>What we need from you</h3>
+        <ul>
+          <li>Read-only access to a copy of the financial system database, or our read-only scripts run by your team</li>
+          <li>The grant register and the bank statements for the grant accounts</li>
+          <li>Payment certificates, invoices and contracts for the grant projects</li>
+          <li>The data strings submitted for the year</li>
+        </ul>
+        <p style="margin-top:12px">A missing input doesn't stop the work: the affected check is marked as not assessed, and the report says so plainly.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mist">
+    <div class="wrap grid2" style="align-items:start">
+      <div class="box">
+        <h3>What we never do</h3>
+        <ul>
+          <li>Post to your live ledger: your officials post, we stage and prove</li>
+          <li>Recognise grant revenue we can't trace to certified work</li>
+          <li>Clear the unspent grant liability to nil "to tidy it up"</li>
+          <li>Change an audited year without the CFO's written decision, and the auditor's during an audit</li>
+          <li>Ask for passwords: you sign us in, or run the read-only scripts we provide</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Why it fits with the rest of our work</h3>
+        <ul>
+          <li>Grants are among the most visible <a href="/health-check/" style="color:var(--teal-dark);font-weight:600">data string</a> errors: we fix them at the source, not only in the schedules</li>
+          <li>Unspent grants, cash-backing and roll-overs are audit-readiness questions</li>
+          <li>PMU salaries and public works stipends belong on the grant's own fund, which our <a href="/payroll-check/" style="color:var(--teal-dark);font-weight:600">payroll check</a> tests</li>
+          <li>Receipts wrongly labelled as a grant are a <a href="/revenue-check/" style="color:var(--teal-dark);font-weight:600">revenue</a> problem as much as a grant one</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="approach on-dark">
+    <div class="wrap">
+      <div class="head" style="margin-bottom:28px">
+        <div class="eyebrow">Fee</div>
+        <h2>Start small. Fixed price, agreed upfront.</h2>
+        <p>The grant reconciliation check and the year-end and roll-over pack are fixed fees, quoted and agreed in writing before we start. Monthly grant support is quoted per month, on scope.</p>
+      </div>
+      <div class="steps" style="grid-template-columns:repeat(3,1fr)">
+        <div class="step"><b>CHECK</b><h3>Grant reconciliation check</h3><p>Every grant this year: receipts, every certificate, retentions, VAT, conditions met, unspent against cash, and Treasury's schedules. A fix list with journals staged and a CFO briefing. About 10 working days.</p></div>
+        <div class="step"><b>YEAR END</b><h3>Grant year-end and roll-over pack</h3><p>Unspent per grant, proof of cash-backing, the commitments schedule, support for the roll-over application, the note for the financial statements and the audit file.</p></div>
+        <div class="step"><b>SUPPORT</b><h3>Monthly grant support</h3><p>The monthly grant register reconciliation, conditions-met journals staged, certificate checks before payment, and the schedule tests before every upload.</p></div>
+      </div>
+      <p style="color:#C9D6E3;margin-top:36px;max-width:720px">The report is yours to keep, put in your audit file and share with your PMU and consulting engineers, whether or not you work with us afterwards.</p>
+      <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:26px">
+        <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Grant%20management%20quote">Ask for a quote</a>
+        <a class="btn btn-ghost" href="/Tiro-Digital-Grant-Self-Check.pdf" download>Download the free self-check (PDF)</a>
       </div>
     </div>
   </section>""",

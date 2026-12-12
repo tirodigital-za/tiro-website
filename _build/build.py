@@ -11,7 +11,7 @@ import html, json, re, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from content import ARTICLES, HEALTH_CHECK, PAYROLL_CHECK, REVENUE_CHECK, START  # noqa: E402
+from content import ARTICLES, GRANT_CHECK, HEALTH_CHECK, PAYROLL_CHECK, REVENUE_CHECK, START  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://tirodigital.co.za"
@@ -24,6 +24,7 @@ FOOTER = FOOTER.replace("Tiro Digital, back to top", "Tiro Digital, home")
 
 NAV = [("/#services", "Services", None), ("/health-check/", "Health check", "health"),
        ("/payroll-check/", "Payroll check", "payroll"), ("/revenue-check/", "Revenue check", "revenue"),
+       ("/grant-check/", "Grant check", "grant"),
        ("/insights/", "Insights", "insights"),
        ("/#approach", "Approach", None)]
 
@@ -110,6 +111,12 @@ CTA_REVENUE = """<div class="cta-box">
   <a class="btn btn-primary" href="/revenue-check/">See the revenue check</a>
 </div>"""
 
+# Articles with "cta": "grant" point at the grant check instead.
+CTA_GRANT = """<div class="cta-box">
+  <div><h2>Want your grants reconciled?</h2><p>Our grant check proves your grant register, ledger and bank agree, and that Treasury's schedules show the work you did, at a fixed fee agreed before we start.</p></div>
+  <a class="btn btn-primary" href="/grant-check/">See the grant check</a>
+</div>"""
+
 
 def start_box(slug):
     """The free method: four steps the reader can take this month, shown before the CTA."""
@@ -149,7 +156,7 @@ for a in ARTICLES:
 {a['body']}
 {start_box(a['slug'])}
 <p class="note">General guidance only, not advice on any municipality's specific circumstances. Deadlines and requirements are set by the MFMA, its regulations and National Treasury circulars, which change: confirm the current version before relying on a date or threshold.</p>
-{CTA_PAYROLL if a.get('cta') == 'payroll' else CTA_REVENUE if a.get('cta') == 'revenue' else CTA}
+{CTA_PAYROLL if a.get('cta') == 'payroll' else CTA_REVENUE if a.get('cta') == 'revenue' else CTA_GRANT if a.get('cta') == 'grant' else CTA}
       </article>
     </div>
   </section>"""
@@ -216,6 +223,15 @@ schema = {"@context": "https://schema.org", "@type": "Service", "name": h["title
           "description": h["lede"], "url": SITE + "/revenue-check/"}
 write("revenue-check/index.html", page("/revenue-check/", h["page_title"], h["lede"], h["body"], "revenue", schema))
 pages.append(("/revenue-check/", h["date"], "0.9"))
+
+# ---- grant management and reconciliation (service 7)
+h = GRANT_CHECK
+schema = {"@context": "https://schema.org", "@type": "Service", "name": h["title"],
+          "serviceType": "Municipal grant management and reconciliation", "provider": ORG, "areaServed": "ZA",
+          "audience": {"@type": "Audience", "audienceType": "South African municipalities"},
+          "description": h["lede"], "url": SITE + "/grant-check/"}
+write("grant-check/index.html", page("/grant-check/", h["page_title"], h["lede"], h["body"], "grant", schema))
+pages.append(("/grant-check/", h["date"], "0.9"))
 
 # ---- sitemap + robots
 urls = "\n".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>" for p, d, pr in pages)
