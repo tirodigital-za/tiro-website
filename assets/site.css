@@ -215,3 +215,6 @@ footer small{display:block;width:100%;font-size:12px;color:#6F8399;border-top:1p
 .prose th,.prose td{border-bottom:1px solid #E6EBF1;padding:10px 12px;text-align:left;vertical-align:top}
 .prose th{color:#0B2440;font-weight:700;background:#F5F8FB}
 @media (max-width:700px){.prose table{font-size:14px}.prose th,.prose td{padding:8px}}
+
+.prose .art-banner{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border-radius:14px;margin:0 0 32px}
+.post .thumb{display:block;width:calc(100% + 52px);max-width:none;margin:-26px -26px 18px;height:auto;aspect-ratio:2/1;object-fit:cover;border-radius:var(--r) var(--r) 0 0}

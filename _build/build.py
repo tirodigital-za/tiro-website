@@ -1,3 +1,4 @@
+import json
 """Builds the inner pages of tirodigital.co.za from one template.
 
     python _build/build.py
@@ -43,7 +44,10 @@ def header(active):
 </header>"""
 
 
-def page(path, title, desc, body, active, schema):
+ART_IMG = json.load(open(Path(__file__).with_name("article_images.json"), encoding="utf-8"))
+
+
+def page(path, title, desc, body, active, schema, og=None):
     url = SITE + path
     ld = json.dumps(schema, ensure_ascii=False, indent=1)
     return f"""<!doctype html>
@@ -57,7 +61,7 @@ def page(path, title, desc, body, active, schema):
 <meta property="og:type" content="{'article' if active == 'insights' and path != '/insights/' else 'website'}">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
-<meta property="og:image" content="{SITE}/assets/og-image.png">
+<meta property="og:image" content="{og or SITE + '/assets/og-image.png'}">
 <meta property="og:url" content="{url}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B2440">
@@ -137,6 +141,15 @@ def write(rel, text):
     print("wrote", rel)
 
 
+def og_for(a):
+    return f"{SITE}/img/og/{a['slug']}.jpg" if a["slug"] in ART_IMG else SITE + "/assets/og-image.png"
+
+
+def banner(a):
+    alt = ART_IMG.get(a["slug"])
+    return f'<img class="art-banner" src="/img/insights/{a["slug"]}.jpg" alt="{html.escape(alt)}" width="1600" height="800">' if alt else ""
+
+
 pages = [("/", "2026-12-07", "1.0")]
 
 # ---- articles
@@ -153,6 +166,7 @@ for a in ARTICLES:
   <section>
     <div class="wrap">
       <article class="prose">
+{banner(a)}
 {a['body']}
 {start_box(a['slug'])}
 <p class="note">General guidance only, not advice on any municipality's specific circumstances. Deadlines and requirements are set by the MFMA, its regulations and National Treasury circulars, which change: confirm the current version before relying on a date or threshold.</p>
@@ -163,13 +177,14 @@ for a in ARTICLES:
     schema = {"@context": "https://schema.org", "@type": "Article", "headline": a["title"],
               "description": a["lede"], "datePublished": a["date"], "dateModified": a["date"],
               "author": ORG, "publisher": ORG, "mainEntityOfPage": SITE + path,
-              "image": SITE + "/assets/og-image.png", "inLanguage": "en-ZA"}
+              "image": og_for(a), "inLanguage": "en-ZA"}
     write(f"insights/{a['slug']}/index.html",
-          page(path, f"{a['title']} | Tiro Digital", a["lede"], body, "insights", schema))
+          page(path, f"{a['title']} | Tiro Digital", a["lede"], body, "insights", schema, og_for(a)))
     pages.append((path, a["date"], "0.7"))
 
 # ---- insights index
 cards = "\n".join(f"""        <a class="post" href="/insights/{a['slug']}/">
+          {('<img class="thumb" src="/img/insights/' + a['slug'] + '.jpg" alt="" loading="lazy" width="1600" height="800">') if a['slug'] in ART_IMG else ''}
           <span class="eyebrow">{html.escape(a['topic'])}</span>
           <h2>{html.escape(a['title'])}</h2>
           <p>{html.escape(a['lede'])}</p>
