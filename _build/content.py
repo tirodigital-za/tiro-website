@@ -1134,7 +1134,7 @@ PAYROLL_CHECK = {
 REVENUE_CHECK = {
     "title": "Municipal billing and revenue reconciliation",
     "page_title": "Billing and revenue reconciliation | Tiro Digital",
-    "date": "2026-12-11",
+    "date": "2026-12-22",
     "lede": "We prove your customer ledger, debtor control votes, billing source and cash book against each other, trace every difference to the transaction behind it, and leave your revenue team able to keep them agreed.",
     "body": """  <section class="page-hero on-dark">
     <div class="wrap">
@@ -1245,14 +1245,16 @@ REVENUE_CHECK = {
       <div class="head" style="margin-bottom:28px">
         <div class="eyebrow">Fee</div>
         <h2>Start small. Fixed price, agreed upfront.</h2>
-        <p>The debtors reconciliation check and the full health check are fixed fees, quoted and agreed in writing before we start. Clean-up support is quoted per month, on scope.</p>
+        <p>The quick debtors check, the debtors reconciliation check and the full health check are fixed fees, quoted and agreed in writing before we start. Clean-up support is quoted per month, on scope.</p>
       </div>
-      <div class="steps" style="grid-template-columns:repeat(3,1fr)">
+      <div class="steps">
+        <div class="step"><b>QUICK</b><h3>Quick debtors check</h3><p>One month end, done remotely: the customer ledger against each debtor control vote and the age analysis, service by service, with the largest differences sized and described, and a one-hour call. 5 working days.</p></div>
         <div class="step"><b>CHECK</b><h3>Debtors reconciliation check</h3><p>Customer ledger against the control votes at every month end of the year, every difference traced, a ranked fix list and a CFO briefing. About 10 working days.</p></div>
         <div class="step"><b>FULL</b><h3>Billing and revenue health check</h3><p>All nine proofs, including categories against the valuation roll, billing completeness, interest per year and the effect on Treasury's schedules. About 4 weeks.</p></div>
         <div class="step"><b>SUPPORT</b><h3>Revenue clean-up support</h3><p>Staging correcting journals, proving a re-billing or debtors load on a test copy before it goes live, a monthly revenue checklist and training for the revenue team.</p></div>
       </div>
-      <p style="color:#C9D6E3;margin-top:36px;max-width:720px">The report is yours to keep, put in your audit file and share with your billing vendor, whether or not you work with us afterwards. We work from your financial system's own tables, so we are independent of billing software vendors.</p>
+      <p style="color:#C9D6E3;margin-top:36px;max-width:720px">The quick check works from totals and batch lists only, with no customer names. Tracing each difference to its batch, the other month ends and the fix list stay with the debtors reconciliation check, and its findings note says so.</p>
+      <p style="color:#C9D6E3;margin-top:14px;max-width:720px">The report is yours to keep, put in your audit file and share with your billing vendor, whether or not you work with us afterwards. We work from your financial system's own tables, so we are independent of billing software vendors.</p>
       <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:26px">
         <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Billing%20and%20revenue%20reconciliation%20quote">Ask for a quote</a>
         <a class="btn btn-ghost" href="/Tiro-Digital-Revenue-Self-Check.pdf" download>Download the free self-check (PDF)</a>
@@ -1265,7 +1267,7 @@ REVENUE_CHECK = {
 GRANT_CHECK = {
     "title": "Municipal grant management and reconciliation",
     "page_title": "Grant management and reconciliation | Tiro Digital",
-    "date": "2026-12-12",
+    "date": "2026-12-22",
     "lede": "We take each conditional grant through its whole life cycle, prove the grant register, the ledger and the bank agree, and make Treasury's schedules show the work you actually did.",
     "body": """  <section class="page-hero on-dark">
     <div class="wrap">
@@ -1377,14 +1379,16 @@ GRANT_CHECK = {
       <div class="head" style="margin-bottom:28px">
         <div class="eyebrow">Fee</div>
         <h2>Start small. Fixed price, agreed upfront.</h2>
-        <p>The grant reconciliation check and the year-end and roll-over pack are fixed fees, quoted and agreed in writing before we start. Monthly grant support is quoted per month, on scope.</p>
+        <p>The quick grant check, the grant reconciliation check and the year-end and roll-over pack are fixed fees, quoted and agreed in writing before we start. Monthly grant support is quoted per month, on scope.</p>
       </div>
-      <div class="steps" style="grid-template-columns:repeat(3,1fr)">
+      <div class="steps">
+        <div class="step"><b>QUICK</b><h3>Quick grant check</h3><p>One grant you pick, year to date, done remotely: receipts against the allocation and the bank, the three largest payment certificates walked, unspent against cash, and where the grant shows in C5, C6 and C7. A one-hour call. 5 working days.</p></div>
         <div class="step"><b>CHECK</b><h3>Grant reconciliation check</h3><p>Every grant this year: receipts, every certificate, retentions, VAT, conditions met, unspent against cash, and Treasury's schedules. A fix list with journals staged and a CFO briefing. About 10 working days.</p></div>
         <div class="step"><b>YEAR END</b><h3>Grant year-end and roll-over pack</h3><p>Unspent per grant, proof of cash-backing, the commitments schedule, support for the roll-over application, the note for the financial statements and the audit file.</p></div>
         <div class="step"><b>SUPPORT</b><h3>Monthly grant support</h3><p>The monthly grant register reconciliation, conditions-met journals staged, certificate checks before payment, and the schedule tests before every upload.</p></div>
       </div>
-      <p style="color:#C9D6E3;margin-top:36px;max-width:720px">The report is yours to keep, put in your audit file and share with your PMU and consulting engineers, whether or not you work with us afterwards.</p>
+      <p style="color:#C9D6E3;margin-top:36px;max-width:720px">Every other grant, every certificate and the fix list with draft journals stay with the grant reconciliation check, and the quick check's findings note says so.</p>
+      <p style="color:#C9D6E3;margin-top:14px;max-width:720px">The report is yours to keep, put in your audit file and share with your PMU and consulting engineers, whether or not you work with us afterwards.</p>
       <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:26px">
         <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Grant%20management%20quote">Ask for a quote</a>
         <a class="btn btn-ghost" href="/Tiro-Digital-Grant-Self-Check.pdf" download>Download the free self-check (PDF)</a>
