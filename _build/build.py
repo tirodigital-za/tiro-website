@@ -15,6 +15,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from content import ARTICLES, GRANT_CHECK, HEALTH_CHECK, PAYROLL_CHECK, REVENUE_CHECK, START  # noqa: E402
 from answers import ANSWERS, GLOSSARY, SHOW_BILLING_TERMS, _BILLING  # noqa: E402
 from services import SERVICES, SHOW_CLINIC_DATES, _CLINIC_DATES, _CLINIC_PLAIN  # noqa: E402
+from faqs import FAQS  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://tirodigital.co.za"
@@ -49,7 +50,44 @@ def header(active):
 ART_IMG = json.load(open(Path(__file__).with_name("article_images.json"), encoding="utf-8"))
 
 
+COURSES = ["Building the operating and capital budget", "The MFMA budget cycle, end to end",
+           "From budget to books to schedules", "UIFW, controls and the audit lens",
+           "The monthly close and cash discipline", "Billing, collection and the revenue plan",
+           "GRAP 17 lifecycle and the asset register", "mSCOA in practice", "Submission and rejection triage",
+           "IDP, SDBIP and the performance chain", "Councillor finance oversight: asking the right questions"]
+
+
+def with_faq(path, body, schema):
+    """Append the page's question-and-answer block and add FAQPage (and, for training, the courses)."""
+    qa = FAQS.get(path)
+    if not qa:
+        return body, schema
+    items = "\n".join(f'        <h3>{html.escape(q)}</h3>\n        <p>{html.escape(a)}</p>' for q, a in qa)
+    body = body + f"""
+
+  <section class="mist" id="questions">
+    <div class="wrap prose">
+      <div class="eyebrow">Questions</div>
+      <h2>Common questions</h2>
+{items}
+    </div>
+  </section>"""
+    graph = [{k: v for k, v in schema.items() if k != "@context"},
+             {"@type": "FAQPage", "url": SITE + path,
+              "mainEntity": [{"@type": "Question", "name": q,
+                              "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}]
+    if path == "/training/":
+        graph.append({"@type": "ItemList", "name": "Tiro Digital municipal finance courses",
+                      "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                                           "item": {"@type": "Course", "name": c, "provider": ORG,
+                                                    "inLanguage": "en-ZA",
+                                                    "description": c + ": a practical course for South African municipal officials."}}
+                                          for i, c in enumerate(COURSES)]})
+    return body, {"@context": "https://schema.org", "@graph": graph}
+
+
 def page(path, title, desc, body, active, schema, og=None):
+    body, schema = with_faq(path, body, schema)
     url = SITE + path
     ld = json.dumps(schema, ensure_ascii=False, indent=1)
     return f"""<!doctype html>

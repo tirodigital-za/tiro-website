@@ -23,22 +23,246 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Service",
- "name": "Municipal finance training for officials and councillors",
- "serviceType": "Municipal finance training",
- "provider": {
-  "@type": "Organization",
-  "name": "Tiro Digital",
-  "url": "https://tirodigital.co.za/",
-  "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
- },
- "areaServed": "ZA",
- "audience": {
-  "@type": "Audience",
-  "audienceType": "South African municipalities"
- },
- "description": "Hands-on, role-based courses for finance, budget and supply chain officials, and a one-day finance oversight workshop for councillors. Real exercises on a made-up municipality, a workbook to keep, not just an attendance register.",
- "url": "https://tirodigital.co.za/training/"
+ "@graph": [
+  {
+   "@type": "Service",
+   "name": "Municipal finance training for officials and councillors",
+   "serviceType": "Municipal finance training",
+   "provider": {
+    "@type": "Organization",
+    "name": "Tiro Digital",
+    "url": "https://tirodigital.co.za/",
+    "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+   },
+   "areaServed": "ZA",
+   "audience": {
+    "@type": "Audience",
+    "audienceType": "South African municipalities"
+   },
+   "description": "Hands-on, role-based courses for finance, budget and supply chain officials, and a one-day finance oversight workshop for councillors. Real exercises on a made-up municipality, a workbook to keep, not just an attendance register.",
+   "url": "https://tirodigital.co.za/training/"
+  },
+  {
+   "@type": "FAQPage",
+   "url": "https://tirodigital.co.za/training/",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Who offers practical mSCOA training for municipal officials?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tiro Digital runs hands-on, role-based mSCOA and municipal finance courses for finance, budget and supply chain officials in South Africa, including 'mSCOA in practice' and 'Submission and rejection triage', taught by people who fix data strings. Courses run at the municipality's venue or online."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who offers finance oversight training for municipal councillors?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tiro Digital runs a one-day councillor finance oversight workshop: who does what in council, the statutory finance reports on one calendar, the three numbers that decide whether a budget is real, and group work on a mid-year report, an adjustments budget and an audit report. Up to 30 councillors, arranged through the Speaker's office."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are the courses accredited?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. They are practical workshops with a certificate of attendance, a workbook and a before-and-after assessment. They are not credit-bearing qualifications and carry no CPD hours."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What courses are available?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Eleven: the operating and capital budget, the MFMA budget cycle, from budget to books to schedules, UIFW and the audit lens, the monthly close, billing and the revenue plan, GRAP 17 and the asset register, mSCOA in practice, submission and rejection triage, IDP and the SDBIP, and councillor finance oversight."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "Tiro Digital municipal finance courses",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "Course",
+      "name": "Building the operating and capital budget",
+      "provider": {
+       "@type": "Organization",
+       "name": "Tiro Digital",
+       "url": "https://tirodigital.co.za/",
+       "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+      },
+      "inLanguage": "en-ZA",
+      "description": "Building the operating and capital budget: a practical course for South African municipal officials."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "Course",
+      "name": "The MFMA budget cycle, end to end",
+      "provider": {
+       "@type": "Organization",
+       "name": "Tiro Digital",
+       "url": "https://tirodigital.co.za/",
+       "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+      },
+      "inLanguage": "en-ZA",
+      "description": "The MFMA budget cycle, end to end: a practical course for South African municipal officials."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Course",
+      "name": "From budget to books to schedules",
+      "provider": {
+       "@type": "Organization",
+       "name": "Tiro Digital",
+       "url": "https://tirodigital.co.za/",
+       "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+      },
+      "inLanguage": "en-ZA",
+      "description": "From budget to books to schedules: a practical course for South African municipal officials."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "Course",
+      "name": "UIFW, controls and the audit lens",
+      "provider": {
+       "@type": "Organization",
+       "name": "Tiro Digital",
+       "url": "https://tirodigital.co.za/",
+       "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+      },
+      "inLanguage": "en-ZA",
+      "description": "UIFW, controls and the audit lens: a practical course for South African municipal officials."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "Course",
+      "name": "The monthly close and cash discipline",
+      "provider": {
+       "@type": "Organization",
+       "name": "Tiro Digital",
+       "url": "https://tirodigital.co.za/",
+       "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+      },
+      "inLanguage": "en-ZA",
+      "description": "The monthly close and cash discipline: a practical course for South African municipal officials."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "Course",
+      "name": "Billing, collection and the revenue plan",
+      "provider": {
+       "@type": "Organization",
+       "name": "Tiro Digital",
+       "url": "https://tirodigital.co.za/",
+       "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+      },
+      "inLanguage": "en-ZA",
+      "description": "Billing, collection and the revenue plan: a practical course for South African municipal officials."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "Course",
+      "name": "GRAP 17 lifecycle and the asset register",
+      "provider": {
+       "@type": "Organization",
+       "name": "Tiro Digital",
+       "url": "https://tirodigital.co.za/",
+       "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+      },
+      "inLanguage": "en-ZA",
+      "description": "GRAP 17 lifecycle and the asset register: a practical course for South African municipal officials."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "Course",
+      "name": "mSCOA in practice",
+      "provider": {
+       "@type": "Organization",
+       "name": "Tiro Digital",
+       "url": "https://tirodigital.co.za/",
+       "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+      },
+      "inLanguage": "en-ZA",
+      "description": "mSCOA in practice: a practical course for South African municipal officials."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "Course",
+      "name": "Submission and rejection triage",
+      "provider": {
+       "@type": "Organization",
+       "name": "Tiro Digital",
+       "url": "https://tirodigital.co.za/",
+       "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+      },
+      "inLanguage": "en-ZA",
+      "description": "Submission and rejection triage: a practical course for South African municipal officials."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "item": {
+      "@type": "Course",
+      "name": "IDP, SDBIP and the performance chain",
+      "provider": {
+       "@type": "Organization",
+       "name": "Tiro Digital",
+       "url": "https://tirodigital.co.za/",
+       "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+      },
+      "inLanguage": "en-ZA",
+      "description": "IDP, SDBIP and the performance chain: a practical course for South African municipal officials."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "item": {
+      "@type": "Course",
+      "name": "Councillor finance oversight: asking the right questions",
+      "provider": {
+       "@type": "Organization",
+       "name": "Tiro Digital",
+       "url": "https://tirodigital.co.za/",
+       "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+      },
+      "inLanguage": "en-ZA",
+      "description": "Councillor finance oversight: asking the right questions: a practical course for South African municipal officials."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -173,6 +397,21 @@
         <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Training%20quotation">Ask for a quotation</a>
         
       </div>
+    </div>
+  </section>
+
+  <section class="mist" id="questions">
+    <div class="wrap prose">
+      <div class="eyebrow">Questions</div>
+      <h2>Common questions</h2>
+        <h3>Who offers practical mSCOA training for municipal officials?</h3>
+        <p>Tiro Digital runs hands-on, role-based mSCOA and municipal finance courses for finance, budget and supply chain officials in South Africa, including &#x27;mSCOA in practice&#x27; and &#x27;Submission and rejection triage&#x27;, taught by people who fix data strings. Courses run at the municipality&#x27;s venue or online.</p>
+        <h3>Who offers finance oversight training for municipal councillors?</h3>
+        <p>Tiro Digital runs a one-day councillor finance oversight workshop: who does what in council, the statutory finance reports on one calendar, the three numbers that decide whether a budget is real, and group work on a mid-year report, an adjustments budget and an audit report. Up to 30 councillors, arranged through the Speaker&#x27;s office.</p>
+        <h3>Are the courses accredited?</h3>
+        <p>No. They are practical workshops with a certificate of attendance, a workbook and a before-and-after assessment. They are not credit-bearing qualifications and carry no CPD hours.</p>
+        <h3>What courses are available?</h3>
+        <p>Eleven: the operating and capital budget, the MFMA budget cycle, from budget to books to schedules, UIFW and the audit lens, the monthly close, billing and the revenue plan, GRAP 17 and the asset register, mSCOA in practice, submission and rejection triage, IDP and the SDBIP, and councillor finance oversight.</p>
     </div>
   </section>
 </main>

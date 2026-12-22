@@ -1,0 +1,28 @@
+# Tiro Digital
+
+> Tiro Digital (Pty) Ltd is a South African municipal finance consulting firm. It helps local and district municipalities get municipal finance right under mSCOA, the MFMA and GRAP: budgets, in-year reports and National Treasury data strings that reconcile, payroll, billing and revenue, and conditional grants that agree to the ledger, CA(SA)-led annual financial statements and audit readiness, and practical training for officials and councillors.
+
+Registered with CIPC (2026/573880/07) and on National Treasury's Central Supplier Database (CSD supplier number MAAA1799453). B-BBEE Level 1 (EME). Contact: info@tirodigital.co.za. Work is remote by default and read-only: officials post every journal, and we never ask for system passwords.
+
+## Services
+
+- [mSCOA data string health check](https://tirodigital.co.za/health-check/): fixed-fee diagnostic of what National Treasury will reject and what the auditors will find; report, ranked fix list and walkthrough in 10 working days. A smaller data string quick check covers one period in 5 working days.
+- [Municipal payroll check](https://tirodigital.co.za/payroll-check/): payroll tested against the general ledger, mSCOA accounts, SARS payovers, the budget and councillor upper limits; quick (5 days) or full (10 days); any payroll system.
+- [Billing and revenue reconciliation](https://tirodigital.co.za/revenue-check/): customer ledger, debtor control votes, billing source and cash book proved to agree, every difference traced.
+- [Grant management and reconciliation](https://tirodigital.co.za/grant-check/): conditional grants reconciled across the grant register, the ledger and the bank; unspent grants, roll-overs and Treasury's grant schedules.
+- [Advisory and compliance](https://tirodigital.co.za/advisory/): MTREF budgets, section 28 adjustments budgets, section 71 and 72 reports, Treasury submissions and audit support.
+- [Training](https://tirodigital.co.za/training/): eleven practical courses for municipal officials (including mSCOA in practice and submission and rejection triage) and a one-day councillor finance oversight workshop. Certificate of attendance; not credit-bearing.
+- [Financial statements and audit readiness](https://tirodigital.co.za/audit-readiness/): CA(SA)-led GRAP annual financial statements, audit files, audit responses and action plans that close findings.
+
+## Answers
+
+- [How the health check fee works](https://tirodigital.co.za/answers/health-check-fee/)
+- [What happens on each day of a health check](https://tirodigital.co.za/answers/health-check-process-and-timeline/)
+- [How to appoint Tiro Digital](https://tirodigital.co.za/answers/how-to-appoint-tiro-digital/)
+- [Questions to ask any mSCOA consultant](https://tirodigital.co.za/answers/questions-to-ask-an-mscoa-consultant/)
+- [mSCOA and municipal finance glossary](https://tirodigital.co.za/answers/mscoa-glossary/)
+
+## Insights
+
+- [All articles](https://tirodigital.co.za/insights/): data string rejections, the section 72 mid-year assessment, adjustments budgets, payroll, debtors and re-billing, conditional grants and audit action plans.
+- [Capability statement (PDF)](https://tirodigital.co.za/Tiro-Digital-Capability-Statement.pdf)

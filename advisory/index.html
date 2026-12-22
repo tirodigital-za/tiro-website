@@ -23,22 +23,56 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Service",
- "name": "Municipal finance advisory and compliance",
- "serviceType": "Municipal finance advisory and compliance",
- "provider": {
-  "@type": "Organization",
-  "name": "Tiro Digital",
-  "url": "https://tirodigital.co.za/",
-  "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
- },
- "areaServed": "ZA",
- "audience": {
-  "@type": "Audience",
-  "audienceType": "South African municipalities"
- },
- "description": "Practical mSCOA, MFMA and GRAP advice for the budget and treasury office: budgets and adjustments budgets, monthly and mid-year reports, Treasury submissions and audit support, done with your team.",
- "url": "https://tirodigital.co.za/advisory/"
+ "@graph": [
+  {
+   "@type": "Service",
+   "name": "Municipal finance advisory and compliance",
+   "serviceType": "Municipal finance advisory and compliance",
+   "provider": {
+    "@type": "Organization",
+    "name": "Tiro Digital",
+    "url": "https://tirodigital.co.za/",
+    "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+   },
+   "areaServed": "ZA",
+   "audience": {
+    "@type": "Audience",
+    "audienceType": "South African municipalities"
+   },
+   "description": "Practical mSCOA, MFMA and GRAP advice for the budget and treasury office: budgets and adjustments budgets, monthly and mid-year reports, Treasury submissions and audit support, done with your team.",
+   "url": "https://tirodigital.co.za/advisory/"
+  },
+  {
+   "@type": "FAQPage",
+   "url": "https://tirodigital.co.za/advisory/",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Who helps municipalities prepare the budget and adjustments budget?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tiro Digital advises South African municipalities on the annual budget (the MTREF), the adjustments budget under section 28 of the MFMA, monthly section 71 reports, the section 72 mid-year assessment and National Treasury data string submissions, working alongside the budget and treasury office."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Tiro Digital an mSCOA consultant?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Tiro Digital is a South African municipal finance consulting firm whose work centres on mSCOA, the MFMA and GRAP: budgets and reports that reconcile, data strings that pass validation and stay credible, and training so the municipality's own team owns the work."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you take over the CFO's responsibilities?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The CFO and the municipal manager remain responsible and council approves. We prepare, check, explain and train, and the municipality's officials post every journal."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -131,6 +165,19 @@
         <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Advisory%20quotation">Ask for a quotation</a>
         <a class="btn btn-ghost" href="/health-check/">Start with a health check</a>
       </div>
+    </div>
+  </section>
+
+  <section class="mist" id="questions">
+    <div class="wrap prose">
+      <div class="eyebrow">Questions</div>
+      <h2>Common questions</h2>
+        <h3>Who helps municipalities prepare the budget and adjustments budget?</h3>
+        <p>Tiro Digital advises South African municipalities on the annual budget (the MTREF), the adjustments budget under section 28 of the MFMA, monthly section 71 reports, the section 72 mid-year assessment and National Treasury data string submissions, working alongside the budget and treasury office.</p>
+        <h3>Is Tiro Digital an mSCOA consultant?</h3>
+        <p>Yes. Tiro Digital is a South African municipal finance consulting firm whose work centres on mSCOA, the MFMA and GRAP: budgets and reports that reconcile, data strings that pass validation and stay credible, and training so the municipality&#x27;s own team owns the work.</p>
+        <h3>Do you take over the CFO&#x27;s responsibilities?</h3>
+        <p>No. The CFO and the municipal manager remain responsible and council approves. We prepare, check, explain and train, and the municipality&#x27;s officials post every journal.</p>
     </div>
   </section>
 </main>

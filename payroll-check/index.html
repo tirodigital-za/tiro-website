@@ -23,22 +23,64 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Service",
- "name": "Municipal payroll check",
- "serviceType": "Municipal payroll review",
- "provider": {
-  "@type": "Organization",
-  "name": "Tiro Digital",
-  "url": "https://tirodigital.co.za/",
-  "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
- },
- "areaServed": "ZA",
- "audience": {
-  "@type": "Audience",
-  "audienceType": "South African municipalities"
- },
- "description": "A fixed-fee check that your payroll reaches the ledger, the right mSCOA accounts, SARS and the budget correctly, whichever system runs it. Report in 5 or 10 working days.",
- "url": "https://tirodigital.co.za/payroll-check/"
+ "@graph": [
+  {
+   "@type": "Service",
+   "name": "Municipal payroll check",
+   "serviceType": "Municipal payroll review",
+   "provider": {
+    "@type": "Organization",
+    "name": "Tiro Digital",
+    "url": "https://tirodigital.co.za/",
+    "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+   },
+   "areaServed": "ZA",
+   "audience": {
+    "@type": "Audience",
+    "audienceType": "South African municipalities"
+   },
+   "description": "A fixed-fee check that your payroll reaches the ledger, the right mSCOA accounts, SARS and the budget correctly, whichever system runs it. Report in 5 or 10 working days.",
+   "url": "https://tirodigital.co.za/payroll-check/"
+  },
+  {
+   "@type": "FAQPage",
+   "url": "https://tirodigital.co.za/payroll-check/",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Who checks municipal payroll against the ledger, mSCOA and SARS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tiro Digital, a South African municipal finance consulting firm, runs a fixed-fee municipal payroll check. It tests whether payroll reaches the general ledger, the right mSCOA accounts, the SARS payovers and the budget correctly, with councillor upper limits included, and reports the rand value of every finding and who fixes it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which payroll systems does the payroll check work with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Any. Tiro Digital is independent of payroll software vendors and works from the system's own reports, whether the municipality runs PayDay, Sage 300 People (VIP) or another payroll system."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does a municipal payroll check take?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The quick check covers one recent month and takes 5 working days. The full check covers the financial year to date with all eight checks and takes 10 working days. Both are counted from a complete set of inputs, and both are done remotely by default."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you need access to our payroll system?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. We work from standard reports and copies, never in the live system, and never ask for a password. A POPIA operator agreement is signed before any personal information is shared."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -180,6 +222,21 @@
         <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Payroll%20check%20quote">Ask for a quote</a>
         <a class="btn btn-ghost" href="/insights/payroll-before-it-reaches-the-ledger/">Read: where payroll goes wrong</a>
       </div>
+    </div>
+  </section>
+
+  <section class="mist" id="questions">
+    <div class="wrap prose">
+      <div class="eyebrow">Questions</div>
+      <h2>Common questions</h2>
+        <h3>Who checks municipal payroll against the ledger, mSCOA and SARS?</h3>
+        <p>Tiro Digital, a South African municipal finance consulting firm, runs a fixed-fee municipal payroll check. It tests whether payroll reaches the general ledger, the right mSCOA accounts, the SARS payovers and the budget correctly, with councillor upper limits included, and reports the rand value of every finding and who fixes it.</p>
+        <h3>Which payroll systems does the payroll check work with?</h3>
+        <p>Any. Tiro Digital is independent of payroll software vendors and works from the system&#x27;s own reports, whether the municipality runs PayDay, Sage 300 People (VIP) or another payroll system.</p>
+        <h3>How long does a municipal payroll check take?</h3>
+        <p>The quick check covers one recent month and takes 5 working days. The full check covers the financial year to date with all eight checks and takes 10 working days. Both are counted from a complete set of inputs, and both are done remotely by default.</p>
+        <h3>Do you need access to our payroll system?</h3>
+        <p>No. We work from standard reports and copies, never in the live system, and never ask for a password. A POPIA operator agreement is signed before any personal information is shared.</p>
     </div>
   </section>
 </main>

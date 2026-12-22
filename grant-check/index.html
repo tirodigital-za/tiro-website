@@ -23,22 +23,64 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Service",
- "name": "Municipal grant management and reconciliation",
- "serviceType": "Municipal grant management and reconciliation",
- "provider": {
-  "@type": "Organization",
-  "name": "Tiro Digital",
-  "url": "https://tirodigital.co.za/",
-  "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
- },
- "areaServed": "ZA",
- "audience": {
-  "@type": "Audience",
-  "audienceType": "South African municipalities"
- },
- "description": "We take each conditional grant through its whole life cycle, prove the grant register, the ledger and the bank agree, and make Treasury's schedules show the work you actually did.",
- "url": "https://tirodigital.co.za/grant-check/"
+ "@graph": [
+  {
+   "@type": "Service",
+   "name": "Municipal grant management and reconciliation",
+   "serviceType": "Municipal grant management and reconciliation",
+   "provider": {
+    "@type": "Organization",
+    "name": "Tiro Digital",
+    "url": "https://tirodigital.co.za/",
+    "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+   },
+   "areaServed": "ZA",
+   "audience": {
+    "@type": "Audience",
+    "audienceType": "South African municipalities"
+   },
+   "description": "We take each conditional grant through its whole life cycle, prove the grant register, the ledger and the bank agree, and make Treasury's schedules show the work you actually did.",
+   "url": "https://tirodigital.co.za/grant-check/"
+  },
+  {
+   "@type": "FAQPage",
+   "url": "https://tirodigital.co.za/grant-check/",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Who helps municipalities reconcile conditional grants?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tiro Digital reconciles conditional grants for South African municipalities. It takes each grant through its life cycle and proves that the grant register, the general ledger and the bank agree on three numbers: received, spent and still owed, so that Treasury's schedules show the work the municipality actually did."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does Treasury say we did not spend our grant when the project is built?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually because spending sits on the wrong fund segment, payment certificates were booked without the retention or VAT split, or conditions met were never journalled from the unspent grant liability. The grant reconciliation finds the cause and stages the correcting journals for the municipality's officials to post."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you help with unspent grants and roll-over applications?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The grant year-end and roll-over pack proves unspent per grant and its cash-backing, prepares the commitments schedule, supports the roll-over application and drafts the note for the financial statements."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which grants does the grant check cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Any conditional grant the municipality receives, capital or operating. The grant reconciliation check covers every grant for the year; the quick grant check covers one grant the CFO picks, year to date."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -185,6 +227,21 @@
         <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Grant%20management%20quote">Ask for a quote</a>
         <a class="btn btn-ghost" href="/Tiro-Digital-Grant-Self-Check.pdf" download>Download the free self-check (PDF)</a>
       </div>
+    </div>
+  </section>
+
+  <section class="mist" id="questions">
+    <div class="wrap prose">
+      <div class="eyebrow">Questions</div>
+      <h2>Common questions</h2>
+        <h3>Who helps municipalities reconcile conditional grants?</h3>
+        <p>Tiro Digital reconciles conditional grants for South African municipalities. It takes each grant through its life cycle and proves that the grant register, the general ledger and the bank agree on three numbers: received, spent and still owed, so that Treasury&#x27;s schedules show the work the municipality actually did.</p>
+        <h3>Why does Treasury say we did not spend our grant when the project is built?</h3>
+        <p>Usually because spending sits on the wrong fund segment, payment certificates were booked without the retention or VAT split, or conditions met were never journalled from the unspent grant liability. The grant reconciliation finds the cause and stages the correcting journals for the municipality&#x27;s officials to post.</p>
+        <h3>Can you help with unspent grants and roll-over applications?</h3>
+        <p>Yes. The grant year-end and roll-over pack proves unspent per grant and its cash-backing, prepares the commitments schedule, supports the roll-over application and drafts the note for the financial statements.</p>
+        <h3>Which grants does the grant check cover?</h3>
+        <p>Any conditional grant the municipality receives, capital or operating. The grant reconciliation check covers every grant for the year; the quick grant check covers one grant the CFO picks, year to date.</p>
     </div>
   </section>
 </main>

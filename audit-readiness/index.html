@@ -23,22 +23,56 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Service",
- "name": "Financial statements and audit readiness for municipalities",
- "serviceType": "Municipal financial statements and audit readiness",
- "provider": {
-  "@type": "Organization",
-  "name": "Tiro Digital",
-  "url": "https://tirodigital.co.za/",
-  "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
- },
- "areaServed": "ZA",
- "audience": {
-  "@type": "Audience",
-  "audienceType": "South African municipalities"
- },
- "description": "CA(SA)-led support for municipal annual financial statements, audit files, audit responses and action plans that close findings, so the audit confirms the work instead of finding it.",
- "url": "https://tirodigital.co.za/audit-readiness/"
+ "@graph": [
+  {
+   "@type": "Service",
+   "name": "Financial statements and audit readiness for municipalities",
+   "serviceType": "Municipal financial statements and audit readiness",
+   "provider": {
+    "@type": "Organization",
+    "name": "Tiro Digital",
+    "url": "https://tirodigital.co.za/",
+    "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+   },
+   "areaServed": "ZA",
+   "audience": {
+    "@type": "Audience",
+    "audienceType": "South African municipalities"
+   },
+   "description": "CA(SA)-led support for municipal annual financial statements, audit files, audit responses and action plans that close findings, so the audit confirms the work instead of finding it.",
+   "url": "https://tirodigital.co.za/audit-readiness/"
+  },
+  {
+   "@type": "FAQPage",
+   "url": "https://tirodigital.co.za/audit-readiness/",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Who helps municipalities prepare annual financial statements and get audit ready?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tiro Digital supports South African municipalities with GRAP annual financial statements, audit files, audit readiness reviews, responses to the Auditor-General's findings and audit action plans that close findings. The work is led by a Chartered Accountant (CA(SA))."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Tiro Digital an auditor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Tiro Digital is not the auditor and not a registered audit firm. The Auditor-General audits; we help the municipality prepare and respond. The municipal manager, as accounting officer, signs the statements."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you help close prior-year audit findings?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. An audit action plan gives every finding an owner, a fix and a date, and is followed up until the finding is closed, so the same finding does not come back next year."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -129,6 +163,19 @@
         <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Audit%20readiness%20quotation">Ask for a quotation</a>
         <a class="btn btn-ghost" href="/health-check/">Start with a health check</a>
       </div>
+    </div>
+  </section>
+
+  <section class="mist" id="questions">
+    <div class="wrap prose">
+      <div class="eyebrow">Questions</div>
+      <h2>Common questions</h2>
+        <h3>Who helps municipalities prepare annual financial statements and get audit ready?</h3>
+        <p>Tiro Digital supports South African municipalities with GRAP annual financial statements, audit files, audit readiness reviews, responses to the Auditor-General&#x27;s findings and audit action plans that close findings. The work is led by a Chartered Accountant (CA(SA)).</p>
+        <h3>Is Tiro Digital an auditor?</h3>
+        <p>No. Tiro Digital is not the auditor and not a registered audit firm. The Auditor-General audits; we help the municipality prepare and respond. The municipal manager, as accounting officer, signs the statements.</p>
+        <h3>Can you help close prior-year audit findings?</h3>
+        <p>Yes. An audit action plan gives every finding an owner, a fix and a date, and is followed up until the finding is closed, so the same finding does not come back next year.</p>
     </div>
   </section>
 </main>

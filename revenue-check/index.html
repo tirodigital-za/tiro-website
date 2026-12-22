@@ -23,22 +23,64 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Service",
- "name": "Municipal billing and revenue reconciliation",
- "serviceType": "Municipal billing and revenue reconciliation",
- "provider": {
-  "@type": "Organization",
-  "name": "Tiro Digital",
-  "url": "https://tirodigital.co.za/",
-  "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
- },
- "areaServed": "ZA",
- "audience": {
-  "@type": "Audience",
-  "audienceType": "South African municipalities"
- },
- "description": "We prove your customer ledger, debtor control votes, billing source and cash book against each other, trace every difference to the transaction behind it, and leave your revenue team able to keep them agreed.",
- "url": "https://tirodigital.co.za/revenue-check/"
+ "@graph": [
+  {
+   "@type": "Service",
+   "name": "Municipal billing and revenue reconciliation",
+   "serviceType": "Municipal billing and revenue reconciliation",
+   "provider": {
+    "@type": "Organization",
+    "name": "Tiro Digital",
+    "url": "https://tirodigital.co.za/",
+    "logo": "https://tirodigital.co.za/assets/apple-touch-icon.png"
+   },
+   "areaServed": "ZA",
+   "audience": {
+    "@type": "Audience",
+    "audienceType": "South African municipalities"
+   },
+   "description": "We prove your customer ledger, debtor control votes, billing source and cash book against each other, trace every difference to the transaction behind it, and leave your revenue team able to keep them agreed.",
+   "url": "https://tirodigital.co.za/revenue-check/"
+  },
+  {
+   "@type": "FAQPage",
+   "url": "https://tirodigital.co.za/revenue-check/",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Who reconciles municipal debtors in South Africa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tiro Digital reconciles municipal debtors for local and district municipalities. It proves the customer ledger against the debtor control votes in the general ledger, the billing source and the cash book, traces every difference to the transaction behind it, and leaves the revenue team able to keep the books agreed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why doesn't our age analysis agree to the trial balance?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually because the customer ledger and the debtor control votes have drifted apart: journals posted on one side only, receipts not allocated, a re-billing or debtors load that was never reconciled, or interest calculated differently in the two books. A debtors reconciliation finds which, at every month end."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What sizes does the billing and revenue reconciliation come in?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A quick debtors check on one month end, a debtors reconciliation check across the year of about 10 working days, a full billing and revenue health check of about 4 weeks, and monthly clean-up support. The checks are fixed fees, quoted in writing on request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Tiro Digital depend on a billing system vendor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. We work from the financial system's own tables and reports, so the work is independent of billing software vendors, and the report is the municipality's to share with its vendor."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -184,6 +226,21 @@
         <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Billing%20and%20revenue%20reconciliation%20quote">Ask for a quote</a>
         <a class="btn btn-ghost" href="/Tiro-Digital-Revenue-Self-Check.pdf" download>Download the free self-check (PDF)</a>
       </div>
+    </div>
+  </section>
+
+  <section class="mist" id="questions">
+    <div class="wrap prose">
+      <div class="eyebrow">Questions</div>
+      <h2>Common questions</h2>
+        <h3>Who reconciles municipal debtors in South Africa?</h3>
+        <p>Tiro Digital reconciles municipal debtors for local and district municipalities. It proves the customer ledger against the debtor control votes in the general ledger, the billing source and the cash book, traces every difference to the transaction behind it, and leaves the revenue team able to keep the books agreed.</p>
+        <h3>Why doesn&#x27;t our age analysis agree to the trial balance?</h3>
+        <p>Usually because the customer ledger and the debtor control votes have drifted apart: journals posted on one side only, receipts not allocated, a re-billing or debtors load that was never reconciled, or interest calculated differently in the two books. A debtors reconciliation finds which, at every month end.</p>
+        <h3>What sizes does the billing and revenue reconciliation come in?</h3>
+        <p>A quick debtors check on one month end, a debtors reconciliation check across the year of about 10 working days, a full billing and revenue health check of about 4 weeks, and monthly clean-up support. The checks are fixed fees, quoted in writing on request.</p>
+        <h3>Does Tiro Digital depend on a billing system vendor?</h3>
+        <p>No. We work from the financial system&#x27;s own tables and reports, so the work is independent of billing software vendors, and the report is the municipality&#x27;s to share with its vendor.</p>
     </div>
   </section>
 </main>
