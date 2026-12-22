@@ -971,7 +971,7 @@ HEALTH_CHECK = {
           <li><b>Day 9:</b> walkthrough with your budget office</li>
           <li><b>Day 10:</b> final report issued</li>
         </ul>
-        <p style="margin-top:12px">10 working days from a complete set of inputs.</p>
+        <p style="margin-top:12px">10 working days from a complete set of inputs. <a href="/answers/health-check-process-and-timeline/">What happens on each day</a>.</p>
       </div>
     </div>
   </section>
@@ -989,9 +989,10 @@ HEALTH_CHECK = {
         <div class="step"><b>ONGOING</b><h3>Quarterly</h3><p>The check repeated each quarter, with support on provincial treasury queries and mid-year reporting.</p></div>
       </div>
       <p style="color:#C9D6E3;margin-top:36px;max-width:720px">The report is yours to keep, put in your audit file and share with your ERP vendor, whether or not you work with us afterwards.</p>
-      <p style="color:#C9D6E3;margin-top:14px;max-width:720px">Tiro Digital is registered on National Treasury's Central Supplier Database (CSD), supplier number MAAA1799453.</p>
+      <p style="color:#C9D6E3;margin-top:14px;max-width:720px">Tiro Digital is registered on National Treasury's Central Supplier Database (CSD), supplier number MAAA1799453. See <a href="/answers/how-to-appoint-tiro-digital/" style="color:#fff">how to appoint us</a> and the <a href="/answers/questions-to-ask-an-mscoa-consultant/" style="color:#fff">questions to ask any mSCOA consultant</a>.</p>
       <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:26px">
         <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Data%20string%20health%20check%20quote">Ask for a quote</a>
+        <a class="btn btn-ghost" href="/answers/health-check-fee/">How the fee works</a>
         <a class="btn btn-ghost" href="/insights/why-treasury-rejects-a-data-string/">Read: 5 reasons strings are rejected</a>
       </div>
     </div>
