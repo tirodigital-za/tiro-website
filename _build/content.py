@@ -984,7 +984,7 @@ HEALTH_CHECK = {
         <p>{_FEE_NOTE}</p>
       </div>
       <div class="steps">
-        <div class="step"><b>QUICK</b><h3>Quick check</h3><p>A separate, smaller job: one period, done remotely. Where each posting lands in A4, A6 and A7, fund, function and item combinations that break Treasury's rules, the ten largest findings with their rand value and fix, and a one-hour call. 5 working days.</p></div>
+        <div class="step"><b>QUICK</b><h3>Quick check</h3><p>A separate, smaller job: one period, done remotely. The ten largest findings with their rand value and fix, and a one-hour call. 5 working days. <a href="/answers/health-check-fee/#quick-check" style="color:#fff">What it covers</a>.</p></div>
         <div class="step"><b>LOCAL</b><h3>One municipality</h3><p>One municipality, one period.</p></div>
         <div class="step"><b>DISTRICT</b><h3>District and entities</h3><p>One district, one period, including entity consolidation.</p></div>
         <div class="step"><b>ONGOING</b><h3>Quarterly</h3><p>The check repeated each quarter, with support on provincial treasury queries and mid-year reporting.</p></div>
