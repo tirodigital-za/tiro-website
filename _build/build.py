@@ -13,6 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from content import ARTICLES, GRANT_CHECK, HEALTH_CHECK, PAYROLL_CHECK, REVENUE_CHECK, START  # noqa: E402
+from answers import ANSWERS, GLOSSARY, SHOW_BILLING_TERMS, _BILLING  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://tirodigital.co.za"
@@ -247,6 +248,49 @@ schema = {"@context": "https://schema.org", "@type": "Service", "name": h["title
           "description": h["lede"], "url": SITE + "/grant-check/"}
 write("grant-check/index.html", page("/grant-check/", h["page_title"], h["lede"], h["body"], "grant", schema))
 pages.append(("/grant-check/", h["date"], "0.9"))
+
+# ---- answer pages (one buyer's question each)
+def _text(h):
+    return html.unescape(re.sub(r"<[^>]+>", "", h)).strip()
+
+
+ANS_DATE = "2026-12-22"
+for a in ANSWERS:
+    path = f"/answers/{a['slug']}/"
+    if a.get("glossary"):
+        items = "\n".join(f'<dt id="{i}"><a href="#{i}">{html.escape(t)}</a></dt>\n<dd>{html.escape(d)}</dd>' for i, t, d in GLOSSARY)
+        inner = f'<p><strong>This glossary explains, in plain language, the terms used in South African municipal finance and mSCOA reporting.</strong> Each term has its own link, so you can share the one you need.</p>\n<dl class="glossary">\n{items}\n</dl>'
+        schema = {"@context": "https://schema.org", "@type": "DefinedTermSet", "name": a["title"], "url": SITE + path,
+                  "publisher": ORG, "inLanguage": "en-ZA",
+                  "hasDefinedTerm": [{"@type": "DefinedTerm", "name": t, "description": d, "url": f"{SITE}{path}#{i}"} for i, t, d in GLOSSARY]}
+    else:
+        inner = a["body"].replace("{billing}", _BILLING if SHOW_BILLING_TERMS else "")
+        if a.get("faq"):
+            qs = re.findall(r"<h2[^>]*>(.*?)</h2>\s*(.*?)(?=<h2|$)", inner, re.S)
+            schema = {"@context": "https://schema.org", "@type": "FAQPage", "url": SITE + path, "inLanguage": "en-ZA",
+                      "mainEntity": [{"@type": "Question", "name": _text(q),
+                                      "acceptedAnswer": {"@type": "Answer", "text": _text(ans)}} for q, ans in qs]}
+        else:
+            schema = {"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["lede"],
+                      "datePublished": ANS_DATE, "dateModified": ANS_DATE, "author": ORG, "publisher": ORG,
+                      "mainEntityOfPage": SITE + path, "inLanguage": "en-ZA"}
+    body = f"""  <section class="page-hero on-dark">
+    <div class="wrap">
+      <p class="crumbs"><a href="/">Tiro Digital</a> · Answers</p>
+      <h1>{html.escape(a['title'])}</h1>
+      <p class="lead">{html.escape(a['lede'])}</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <article class="prose">
+{inner}
+<p class="note">Related: <a href="{a['related']}">{html.escape(a['related_label'])}</a>. Questions? Email <a href="mailto:info@tirodigital.co.za">info@tirodigital.co.za</a>. The Tiro Digital team.</p>
+      </article>
+    </div>
+  </section>"""
+    write(f"answers/{a['slug']}/index.html", page(path, f"{a['title']} | Tiro Digital", a["lede"], body, None, schema))
+    pages.append((path, ANS_DATE, "0.8"))
 
 # ---- sitemap + robots
 urls = "\n".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>" for p, d, pr in pages)

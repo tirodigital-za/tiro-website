@@ -218,3 +218,11 @@ footer small{display:block;width:100%;font-size:12px;color:#6F8399;border-top:1p
 
 .prose .art-banner{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border-radius:14px;margin:0 0 32px}
 .post .thumb{display:block;width:calc(100% + 52px);max-width:none;margin:-26px -26px 18px;height:auto;aspect-ratio:2/1;object-fit:cover;border-radius:var(--r) var(--r) 0 0}
+
+/* Glossary (answer pages) */
+.glossary{margin:28px 0 0}
+.glossary dt{font-weight:600;margin-top:22px;scroll-margin-top:96px}
+.glossary dt a{color:inherit;text-decoration:none}
+.glossary dt a:hover{text-decoration:underline}
+.glossary dt:target{background:#FFF6DD}
+.glossary dd{margin:6px 0 0}
