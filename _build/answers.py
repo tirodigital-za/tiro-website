@@ -40,6 +40,8 @@ ANSWERS = [
 <li><strong>Quarterly:</strong> the check repeated every quarter, with support on provincial treasury queries and mid-year reporting.</li>
 </ul>
 
+<h2 id="quick-check">Is there a smaller option?</h2>
+<p>Yes: the data string quick check, a separate and smaller job. It looks at one period, done remotely: where each posting lands in the schedules, the fund, function and item combinations that break Treasury's rules, and the ten largest findings with their rand value and fix, followed by a one-hour call. It is delivered within 5 working days of a complete set of inputs. It is also a fixed fee, quoted in writing on request. Transaction chains, the provincial rules, this year against last year and the debtors book stay in the full health check.</p>
 <h2 id="why-not-published">Why isn't the amount on the website?</h2>
 <p>Because the right size depends on your municipality: a district with entities is a bigger job than one local municipality, and a quarterly arrangement is priced differently from a single check. A written quotation names the scope, the inputs we need, the timeline and the fee, so your supply chain office has one document to approve.</p>
 
@@ -77,6 +79,8 @@ ANSWERS = [
 <li><strong>Day 10:</strong> final report issued.</li>
 </ul>
 
+<h2 id="quick-check">Is there a shorter option?</h2>
+<p>Yes. The data string quick check is a separate, smaller job on one period, done remotely, and delivered within 5 working days of a complete set of inputs. It needs only the data string, your chart master and your ERP mapping. See <a href="/answers/health-check-fee/#quick-check">what it covers</a>.</p>
 <h2 id="clock">When does the clock start?</h2>
 <p>When the inputs are complete, not when the order arrives. If an input comes late, the timeline moves with it; the fee does not.</p>
 

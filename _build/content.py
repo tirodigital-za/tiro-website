@@ -892,7 +892,7 @@ _FEE_NOTE = "One fixed fee, quoted and agreed in writing before we start. Not ho
 HEALTH_CHECK = {
     "title": "mSCOA data string health check",
     "page_title": "mSCOA data string health check | Tiro Digital",
-    "date": "2026-12-02",
+    "date": "2026-12-22",
     "lede": "A fixed-fee diagnostic that shows what National Treasury will reject, and what the auditors will find, in your mSCOA data string. Report in 10 working days.",
     "body": f"""  <section class="page-hero on-dark">
     <div class="wrap">
@@ -983,12 +983,14 @@ HEALTH_CHECK = {
         <h2>Fixed price. Agreed upfront.</h2>
         <p>{_FEE_NOTE}</p>
       </div>
-      <div class="steps" style="grid-template-columns:repeat(3,1fr)">
+      <div class="steps">
+        <div class="step"><b>QUICK</b><h3>Quick check</h3><p>A separate, smaller job: one period, done remotely. Where each posting lands in A4, A6 and A7, fund, function and item combinations that break Treasury's rules, the ten largest findings with their rand value and fix, and a one-hour call. 5 working days.</p></div>
         <div class="step"><b>LOCAL</b><h3>One municipality</h3><p>One municipality, one period.</p></div>
         <div class="step"><b>DISTRICT</b><h3>District and entities</h3><p>One district, one period, including entity consolidation.</p></div>
         <div class="step"><b>ONGOING</b><h3>Quarterly</h3><p>The check repeated each quarter, with support on provincial treasury queries and mid-year reporting.</p></div>
       </div>
-      <p style="color:#C9D6E3;margin-top:36px;max-width:720px">The report is yours to keep, put in your audit file and share with your ERP vendor, whether or not you work with us afterwards.</p>
+      <p style="color:#C9D6E3;margin-top:36px;max-width:720px">The quick check leaves transaction chains, the provincial rules, this year against last year and the debtors book to the full health check, and says so in its findings note.</p>
+      <p style="color:#C9D6E3;margin-top:14px;max-width:720px">The report is yours to keep, put in your audit file and share with your ERP vendor, whether or not you work with us afterwards.</p>
       <p style="color:#C9D6E3;margin-top:14px;max-width:720px">Tiro Digital is registered on National Treasury's Central Supplier Database (CSD), supplier number MAAA1799453. See <a href="/answers/how-to-appoint-tiro-digital/" style="color:#fff">how to appoint us</a> and the <a href="/answers/questions-to-ask-an-mscoa-consultant/" style="color:#fff">questions to ask any mSCOA consultant</a>.</p>
       <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:26px">
         <a class="btn btn-primary" href="mailto:info@tirodigital.co.za?subject=Data%20string%20health%20check%20quote">Ask for a quote</a>
