@@ -14,6 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from content import ARTICLES, GRANT_CHECK, HEALTH_CHECK, PAYROLL_CHECK, REVENUE_CHECK, START  # noqa: E402
 from answers import ANSWERS, GLOSSARY, SHOW_BILLING_TERMS, _BILLING  # noqa: E402
+from services import SERVICES, SHOW_CLINIC_DATES, _CLINIC_DATES, _CLINIC_PLAIN  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://tirodigital.co.za"
@@ -248,6 +249,17 @@ schema = {"@context": "https://schema.org", "@type": "Service", "name": h["title
           "description": h["lede"], "url": SITE + "/grant-check/"}
 write("grant-check/index.html", page("/grant-check/", h["page_title"], h["lede"], h["body"], "grant", schema))
 pages.append(("/grant-check/", h["date"], "0.9"))
+
+# ---- service pages: advisory, training, financial statements and audit readiness
+for h in SERVICES:
+    path = f"/{h['slug']}/"
+    body = h["body"].replace("{clinics}", _CLINIC_DATES if SHOW_CLINIC_DATES else _CLINIC_PLAIN)
+    schema = {"@context": "https://schema.org", "@type": "Service", "name": h["title"],
+              "serviceType": h["service_type"], "provider": ORG, "areaServed": "ZA",
+              "audience": {"@type": "Audience", "audienceType": "South African municipalities"},
+              "description": h["lede"], "url": SITE + path}
+    write(f"{h['slug']}/index.html", page(path, h["page_title"], h["lede"], body, h["nav"], schema))
+    pages.append((path, h["date"], "0.9"))
 
 # ---- answer pages (one buyer's question each)
 def _text(h):
